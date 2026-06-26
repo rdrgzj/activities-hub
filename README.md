@@ -1,2 +1,2 @@
-# logistics
-Centralize logistics hub for UP CURSOR.
+# UP CURSOR Logistics Hub
+Centralize logistics hub for UP CURSOR's Activities Committee.
