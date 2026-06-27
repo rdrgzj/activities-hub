@@ -3,7 +3,7 @@ import Home from './pages/Home';
 
 function App() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-brand-white flex flex-col items-center">
       <Navbar />
       <Home />
     </div>
