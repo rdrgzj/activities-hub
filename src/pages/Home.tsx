@@ -11,8 +11,8 @@ const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small'
     <div 
       className={`flex flex-col justify-between p-8 border-2 border-black rounded-[2rem] transition-all duration-150 cursor-pointer text-left
         ${size === 'large' 
-          ? 'bg-brand-gray text-gray-900 col-span-2 md:col-span-1 md:row-span-2 min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
-          : 'bg-white text-gray-900 min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
+          ? 'bg-brand-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
+          : 'bg-brand-white text-gray-900 min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
         }`}
     >
       <div className="flex flex-col h-full justify-between gap-6">

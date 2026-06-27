@@ -16,14 +16,14 @@ export default function Navbar() {
             alt="Logistics Hub Logo" 
             className="w-10 h-10 object-contain block shrink-0" 
           />
-          <span className="text-[#10743C] font-logo text-xl font-bold tracking-wider whitespace-nowrap">
+          <span className="text-[#10743C] font-logo text-sm font-bold tracking-wider whitespace-nowrap">
             LOGISTICS HUB
           </span>
         </div>
 
         {/* --- DESKTOP NAVIGATION --- */}
         {/* Uses 'hidden md:flex' to show on desktop and vanish automatically on mobile */}
-        <div className="hidden md:flex gap-7 items-center font-heading font-bold text-sm tracking-wide shrink-0">
+        <div className="hidden md:flex gap-7 items-center font-heading text-sm tracking-wide shrink-0">
           <a href="#" className="text-[#10743C] border-b-2 border-[#10743C] pb-1 no-underline">Home</a>
           <a href="#sops" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">SOPs</a>
           <a href="#venues" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">Venues</a>
