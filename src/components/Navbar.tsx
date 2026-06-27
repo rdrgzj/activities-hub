@@ -17,7 +17,7 @@ export default function Navbar() {
             className="w-13 h-13 object-contain block shrink-0" 
           />
           <span className="text-[#10743C] font-logo text-sm font-bold tracking-wider whitespace-nowrap">
-            LOGISTICS HUB
+            ACTIVITIES
           </span>
         </div>
 
@@ -54,7 +54,7 @@ export default function Navbar() {
       {/* --- MOBILE DROPDOWN MENU PANEL --- */}
       {/* Hidden natively on desktop screens via 'md:hidden' */}
       {isOpen && (
-        <div className="flex md:hidden flex-col gap-4 pl-5 py-4 w-full bg-brand-gray border-t border-gray-200 font-heading shadow-[0_4px_0_0_rgba(0,0,0,1)]">
+        <div className="flex md:hidden flex-col gap-4 pl-8 py-4 w-full bg-brand-gray border-t border-gray-200 font-heading shadow-[0_4px_0_0_rgba(0,0,0,1)]">
           <a href="#" onClick={() => setIsOpen(false)} className="text-[#10743C] no-underline w-full py-1">Home</a>
           <a href="#sops" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">SOPs</a>
           <a href="#venues" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">Venues</a>
