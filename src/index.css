@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+  --font-logo: "Aleo", serif;
+  --font-heading: "Montserrat", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
