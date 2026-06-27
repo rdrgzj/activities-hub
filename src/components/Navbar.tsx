@@ -13,8 +13,8 @@ export default function Navbar() {
         <div className="flex flex-row items-center gap-3 shrink-0">
           <img 
             src={cursorLogo} 
-            alt="Logistics Hub Logo" 
-            className="w-10 h-10 object-contain block shrink-0" 
+            alt="UP CURSOR Logo" 
+            className="w-13 h-13 object-contain block shrink-0" 
           />
           <span className="text-[#10743C] font-logo text-sm font-bold tracking-wider whitespace-nowrap">
             LOGISTICS HUB
