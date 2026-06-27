@@ -12,7 +12,7 @@ const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small'
       className={`flex flex-col justify-between p-8 border-2 border-black rounded-[2rem] transition-all duration-150 cursor-pointer text-left
         ${size === 'large' 
           ? 'bg-brand-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
-          : 'bg-brand-white text-gray-900 min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
+          : 'bg-brand-white text-brand-black min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
         }`}
     >
       <div className="flex flex-col h-full justify-between gap-6">
@@ -24,7 +24,7 @@ const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small'
             {description}
           </p>
         </div>
-        <div className="text-right font-bold text-sm text-[#10743C]">
+        <div className="text-right font-bold text-sm text-brand-red">
           Open →
         </div>
       </div>
@@ -34,14 +34,14 @@ const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small'
 
 export default function Home() {
   return (
-    <div className="max-w-6xl mx-auto px-6 py-12 font-sans">
+    <div className="max-w-6xl mx-auto px-6 py-12">
       
       {/* Title Header */}
       <div className="mb-12">
-        <h1 className="text-4xl md:text-5xl font-heading font-black tracking-tight text-gray-900 mb-3">
+        <h1 className="text-4xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
           WELCOME TO THE LOGISTICS HUB!
         </h1>
-        <p className="text-lg text-gray-600 max-w-2xl font-medium leading-relaxed">
+        <p className="text-lg text-brand-black-50 max-w-2xl font-medium leading-relaxed">
           Your central reference for logistics operations.
         </p>
       </div>

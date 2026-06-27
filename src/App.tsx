@@ -1,14 +1,21 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Home from './pages/Home';
+import SOPs from './pages/SOPs';
 
 function App() {
   return (
-    <div className="min-h-screen bg-brand-white flex flex-col items-center">
-      <Navbar />
-      <div className="w-full max-w-6xl px-6 md:px-12 flex flex-col gap-4">
-        <Home />
+    <BrowserRouter>
+      <div className="min-h-screen bg-brand-white flex flex-col items-center">
+        <Navbar />
+        <div className="w-full max-w-6xl px-6 md:px-12 flex flex-col gap-4">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/sops" element={<SOPs />} />
+          </Routes>
+        </div>
       </div>
-    </div>
+    </BrowserRouter>
   );
 }
 

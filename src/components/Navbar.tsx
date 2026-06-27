@@ -1,8 +1,23 @@
+import { NavLink } from 'react-router-dom';
 import { useState } from 'react';
-import cursorLogo from '../assets/cursor-logo.png'; 
+import actiLogo from '../assets/acti-logo.png'; 
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
+
+  // Helper function for clean, reusable desktop navigation active/default states
+  const getLinkClass = ({ isActive }: { isActive: boolean }) => {
+    return isActive
+      ? "text-brand-red border-b-2 border-brand-red pb-1 no-underline"
+      : "text-brand-black hover:text-brand-red transition-colors no-underline";
+  };
+
+  // Helper function for clean mobile dropdown active/default states
+  const getMobileLinkClass = ({ isActive }: { isActive: boolean }) => {
+    return isActive
+      ? "text-brand-red font-bold no-underline w-full py-1"
+      : "text-brand-black hover:text-brand-red no-underline w-full py-1";
+  };
 
   return (
     <div className="w-full relative z-50">
@@ -10,33 +25,32 @@ export default function Navbar() {
       <nav className="flex flex-row items-center justify-between px-8 py-4 w-full">
         
         {/* Left Side: Logo & Brand Name */}
-        <div className="flex flex-row items-center gap-3 shrink-0">
+        <NavLink to="/" className="flex flex-row items-center gap-3 shrink-0 no-underline">
           <img 
-            src={cursorLogo} 
-            alt="UP CURSOR Logo" 
+            src={actiLogo} 
+            alt="acti logo" 
             className="w-13 h-13 object-contain block shrink-0" 
           />
-          <span className="text-[#10743C] font-logo text-sm font-bold tracking-wider whitespace-nowrap">
+          <span className="text-brand-red font-logo text-sm font-bold tracking-wider whitespace-nowrap translate-y-[2px]">
             ACTIVITIES
           </span>
-        </div>
+        </NavLink>
 
         {/* --- DESKTOP NAVIGATION --- */}
-        {/* Uses 'hidden md:flex' to show on desktop and vanish automatically on mobile */}
-        <div className="hidden md:flex gap-7 items-center font-heading text-sm tracking-wide shrink-0">
-          <a href="#" className="text-[#10743C] border-b-2 border-[#10743C] pb-1 no-underline">Home</a>
-          <a href="#sops" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">SOPs</a>
-          <a href="#venues" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">Venues</a>
-          <a href="#emails" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">Emails</a>
-          <a href="#resources" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">Resources</a>
-          <a href="#faqs" className="text-[#161616] hover:text-[#10743C] transition-colors no-underline">FAQs</a>
+        <div className="hidden md:flex gap-7 items-center font-heading font-bold text-sm tracking-wide shrink-0">
+          {/* 'end' ensures the Home link is only green when precisely on "/" */}
+          <NavLink to="/" end className={getLinkClass}>Home</NavLink>
+          <NavLink to="/sops" className={getLinkClass}>SOPs</NavLink>
+          <NavLink to="/venues" className={getLinkClass}>Venues</NavLink>
+          <NavLink to="/emails" className={getLinkClass}>Emails</NavLink>
+          <NavLink to="/resources" className={getLinkClass}>Resources</NavLink>
+          <NavLink to="/faqs" className={getLinkClass}>FAQs</NavLink>
         </div>
 
         {/* --- MOBILE HAMBURGER BUTTON --- */}
-        {/* Uses 'flex md:hidden' to only show on mobile screen viewports */}
         <button 
           onClick={() => setIsOpen(!isOpen)}
-          className="flex md:hidden items-center justify-center p-2 text-[#161616] border-2 border-black rounded-lg hover:bg-gray-100 cursor-pointer select-none"
+          className="flex md:hidden items-center justify-center p-2 text-brand-black border-2 border-black rounded-lg hover:bg-gray-100 cursor-pointer select-none"
           aria-label="Toggle Menu"
         >
           {isOpen ? (
@@ -52,15 +66,14 @@ export default function Navbar() {
       </nav>
 
       {/* --- MOBILE DROPDOWN MENU PANEL --- */}
-      {/* Hidden natively on desktop screens via 'md:hidden' */}
       {isOpen && (
         <div className="flex md:hidden flex-col gap-4 pl-8 py-4 w-full bg-brand-gray border-t border-gray-200 font-heading shadow-[0_4px_0_0_rgba(0,0,0,1)]">
-          <a href="#" onClick={() => setIsOpen(false)} className="text-[#10743C] no-underline w-full py-1">Home</a>
-          <a href="#sops" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">SOPs</a>
-          <a href="#venues" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">Venues</a>
-          <a href="#emails" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">Emails</a>
-          <a href="#resources" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">Resources</a>
-          <a href="#faqs" onClick={() => setIsOpen(false)} className="text-[#161616] no-underline w-full py-1">FAQs</a>
+          <NavLink to="/" end onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Home</NavLink>
+          <NavLink to="/sops" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>SOPs</NavLink>
+          <NavLink to="/venues" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Venues</NavLink>
+          <NavLink to="/emails" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Emails</NavLink>
+          <NavLink to="/resources" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Resources</NavLink>
+          <NavLink to="/faqs" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>FAQs</NavLink>
         </div>
       )}
     </div>
