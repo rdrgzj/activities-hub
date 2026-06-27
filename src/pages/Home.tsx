@@ -42,7 +42,7 @@ export default function Home() {
           WELCOME TO THE LOGISTICS HUB!
         </h1>
         <p className="text-lg text-gray-600 max-w-2xl font-medium leading-relaxed">
-          Your central reference for logistics operations — SOPs, venue reservation guidelines, email templates, and more.
+          Your central reference for logistics operations.
         </p>
       </div>
 
@@ -50,24 +50,24 @@ export default function Home() {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
         <DashboardCard 
           title="View SOPs" 
-          description="Standard Operating Procedures for warehouse layout, security, and safety compliance guides."
+          description=""
           size="large"
         />
         <DashboardCard 
           title="Reserve a Venue" 
-          description="Book conference spaces, training facilities, or specialized desks." 
+          description=""
         />
         <DashboardCard 
           title="Download Forms" 
-          description="Access print-ready checklists, BOLs, and manifest templates." 
+          description=""
         />
         <DashboardCard 
           title="Send an Email" 
-          description="Pre-approved automated message copies for clients and dispatch updates." 
+          description=""
         />
         <DashboardCard 
           title="Have a Question?" 
-          description="Look up answers to common internal operational inquiries instantly." 
+          description=""
         />
       </div>
 
