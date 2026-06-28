@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Home from './pages/Home';
 import SOPs from './pages/SOPs';
 import Emails from './pages/Emails';
+import Venues from './pages/Venues';
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/sops" element={<SOPs />} />
+            <Route path="/venues" element={<Venues />} />
             <Route path="/emails" element={<Emails />} />
           </Routes>
         </div>

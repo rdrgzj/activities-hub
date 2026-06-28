@@ -2,7 +2,7 @@ import signature from '../assets/signature.png';
 
 export default function Emails() {
     return (
-        <div className="max-w-6xl mx-auto px-6 py-8 text-left mb-5">
+        <div className="max-w-3xl mx-auto px-6 py-8 text-left mb-5">
             <h1 className="text-3xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
                 Email Guidelines
             </h1>

@@ -132,52 +132,50 @@ export default function SOPs() {
     ];
     
     return (
-        <div className="max-w-6xl mx-auto px-6 py-8 text-left mb-5">
+        <div className="max-w-3xl mx-auto px-6 py-8 text-left mb-5">
             <h1 className="text-2xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
-                Standard Operating Procedures
+            Standard Operating Procedures
             </h1>
             <p className="text-sm md:text-xl text-brand-black-50 max-w-2xl">
-                Step-by-step processes for all major logistics workflows. Click any SOP to expand.
+            Step-by-step processes for all major logistics workflows. Click any SOP to expand.
             </p>
 
-            <div className="flex flex-col gap-5 py-10 max-w-3xl mx-auto w-full">
+            <div className="flex flex-col gap-5 py-10 mx-auto w-full">
                 {sopsList.map((sop, index) => {
-                const isOpen = openIndex === index;
+                    const isOpen = openIndex === index;
 
-                return (
-                    <div 
-                    key={index}
-                    className="bg-white border-2 border-black rounded-[1.25rem] transition-all duration-100 overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
-                    >
-                    <button
-                        onClick={() => toggleAccordion(index)}
-                        className="w-full flex items-center justify-between p-4 md:p-6 cursor-pointer font-heading hover:bg-gray-50/50"
-                    >
-                        <span className="text-left text-sm md:text-xl">{sop.title}</span>
-                        <span className={`text-base md:text-xl transition-transform duration-200 ${isOpen ? 'rotate-90' : ''}`}>
-                        &gt;
-                        </span>
-                    </button>
+                    return (
+                        <div 
+                        key={index}
+                        className="bg-white border-2 border-black rounded-[1.25rem] transition-all duration-100 overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
+                        >
+                        <button
+                            onClick={() => toggleAccordion(index)}
+                            className="w-full flex items-center justify-between p-4 md:p-6 cursor-pointer font-heading hover:bg-gray-50/50"
+                        >
+                            <span className="text-left text-sm md:text-xl">{sop.title}</span>
+                            <span className={`text-base md:text-xl transition-transform duration-200 ${isOpen ? 'rotate-90' : ''}`}>
+                            &gt;
+                            </span>
+                        </button>
 
-                    <div 
-                        className={`transition-all duration-300 ease-in-out px-6 border-black overflow-hidden
-                        ${isOpen ? 'max-h-[1000px] pb-6 opacity-100 border-t-2 pt-4' : 'max-h-0 opacity-0 border-t-0'}`}
-                    >
-                        {sop.content}
-                    </div>
-                    </div>
-                );
+                        <div 
+                            className={`transition-all duration-300 ease-in-out px-6 border-black overflow-hidden
+                            ${isOpen ? 'max-h-[1000px] pb-6 opacity-100 border-t-2 pt-4' : 'max-h-0 opacity-0 border-t-0'}`}
+                        >
+                            {sop.content}
+                        </div>
+                        </div>
+                    );
                 })}
             </div>
             
-            <div className=" bg-brand-red/1 border-2 border-brand-red rounded-[1.25rem] p-7">
-            <div>
-            <h2 className="text-2xl font-black font-heading tracking-tight text-brand-red mb-4 uppercase">
-                Important Reminders
-            </h2>
-            
-            <div className="space-y-6 font-sans">
-                <div>
+            <div className="max-w-3xl bg-brand-red/1 border-2 border-brand-red rounded-[1.25rem] p-7">
+                <h2 className="text-2xl font-black font-heading tracking-tight text-brand-red mb-4 uppercase">
+                    Important Reminders
+                </h2>
+                
+                <div className="space-y-6 font-sans">
                     <h3 className="font-bold text-brand-black mb-1">Organization</h3>
                     <ul className="list-disc pl-5 space-y-2 text-sm text-brand-black leading-relaxed mb-4">
                         <li>Always try to make the Tambayan, or anywhere with CURSOR members a fun and safe space.</li>
@@ -185,23 +183,19 @@ export default function SOPs() {
                         <li>Try and be the first person to reach out! Make sure everybody feels involved in the Tambayan or in different org activities.</li>
                         <li>Let’s try and really bond as a Committee so we can set an example for the rest of the org. Actigang!</li>
                     </ul>
-                </div>
-
-                <div>
+                    
                     <h3 className="font-bold text-brand-black mb-1">Self-Care</h3>
                     <ul className="list-disc pl-5 space-y-2 text-sm text-brand-black leading-relaxed mb-4">
                         <li>Don’t be afraid to reach out, especially when you have questions or concerns!</li>
                         <li>Always prioritize your personal well-being, but please try to inform your Committee and team members regarding any such issues.</li>
                     </ul>
-                </div>
 
-                <div className="bg-brand-white border-l-4 border-brand-red p-3">
-                    <p className="text-sm font-bold text-brand-black leading-relaxed italic">
-                        This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
-                    </p>
+                    <div className="bg-brand-white border-l-4 border-brand-red p-3">
+                        <p className="text-sm font-bold text-brand-black leading-relaxed italic">
+                            This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
+                        </p>
+                    </div>
                 </div>
-            </div>
-            </div>
             </div>
         </div>
     )

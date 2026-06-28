@@ -33,7 +33,6 @@ const DashboardCard: React.FC<CardProps> = ({ title, size = 'small', link }) => 
 export default function Home() {
   return (
     <div className="max-w-6xl mx-auto px-6 py-8 text-left mb-5">
-      {/* Title Header */}
       <h1 className="text-3xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
         WELCOME TO THE ACTIVITIES HUB!
       </h1>
@@ -41,8 +40,7 @@ export default function Home() {
         Your central reference for logistics operations.
       </p>
 
-      {/* Responsive Layout Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
+      <div className="py-10 grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
         <DashboardCard 
           title="View SOPs" 
           size="large"
