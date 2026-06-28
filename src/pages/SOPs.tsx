@@ -157,6 +157,49 @@ export default function SOPs() {
                     );
                     })}
                 </div>
+                
+                <div className="max-w-3xl mx-auto w-full bg-brand-red/1 border-2 border-brand-red rounded-[1.25rem] p-8 text-left space-y-8">
+                <div>
+                <h2 className="text-2xl font-black font-heading tracking-tight text-brand-red mb-4 uppercase">
+                    Important Reminders
+                </h2>
+                
+                <div className="space-y-6 font-sans">
+                    <div>
+                    <h3 className="font-bold text-gray-900 mb-1">Organization</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed mb-2">
+                        • Always try to make the Tambayan, or anywhere with CURSOR members a fun and safe space. 
+                    </p>
+                    <p className="text-sm text-gray-600 leading-relaxed mb-2">
+                        • If possible, take care of your fellow members especially outside (and especially when drinking).
+                    </p>
+                    <p className="text-sm text-gray-600 leading-relaxed mb-2">
+                        • Try and be the first person to reach out! Make sure everybody feels involved in the Tambayan or in different org activities.
+                    </p>
+                    <p className="text-sm text-gray-600 leading-relaxed">
+                        • Let’s try and really bond as a Committee so we can set an example for the rest of the org. Actigang!
+                    </p>
+                    </div>
+
+                    <div>
+                    <h3 className="font-bold text-gray-900 mb-1">Self-Care</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed mb-2">
+                        • Don’t be afraid to reach out, especially when you have questions or concerns! 
+                    </p>
+                    <p className="text-sm text-gray-600 leading-relaxed">
+                        • Always prioritize your personal well-being, but please try to inform your Committee and team members regarding any such issues.
+                    </p>
+                    </div>
+
+                    <div className="bg-brand-white border border-gray-200 rounded-xl p-4">
+                    <p className="text-sm font-bold text-gray-800 leading-relaxed italic">
+                        This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
+                    </p>
+                    </div>
+                </div>
+                </div>
+            </div>
+
             </div>
         </div>
     )
