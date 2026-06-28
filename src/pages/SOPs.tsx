@@ -158,7 +158,7 @@ export default function SOPs() {
                     })}
                 </div>
                 
-                <div className="max-w-3xl mx-auto w-full bg-brand-red/1 border-2 border-brand-red rounded-[1.25rem] p-8 text-left space-y-8">
+                <div className="max-w-3xl mx-auto w-full bg-brand-red/1 border-2 border-brand-red rounded-[1.25rem] p-7 text-left space-y-8">
                 <div>
                 <h2 className="text-2xl font-black font-heading tracking-tight text-brand-red mb-4 uppercase">
                     Important Reminders
