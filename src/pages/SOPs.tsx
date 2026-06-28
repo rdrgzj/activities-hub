@@ -178,35 +178,27 @@ export default function SOPs() {
             
             <div className="space-y-6 font-sans">
                 <div>
-                <h3 className="font-bold text-gray-900 mb-1">Organization</h3>
-                <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    • Always try to make the Tambayan, or anywhere with CURSOR members a fun and safe space. 
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    • If possible, take care of your fellow members especially outside (and especially when drinking).
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    • Try and be the first person to reach out! Make sure everybody feels involved in the Tambayan or in different org activities.
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                    • Let’s try and really bond as a Committee so we can set an example for the rest of the org. Actigang!
-                </p>
+                    <h3 className="font-bold text-brand-black mb-1">Organization</h3>
+                    <ul className="list-disc pl-5 space-y-2 text-sm text-brand-black leading-relaxed mb-4">
+                        <li>Always try to make the Tambayan, or anywhere with CURSOR members a fun and safe space.</li>
+                        <li>If possible, take care of your fellow members especially outside (and especially when drinking).</li>
+                        <li>Try and be the first person to reach out! Make sure everybody feels involved in the Tambayan or in different org activities.</li>
+                        <li>Let’s try and really bond as a Committee so we can set an example for the rest of the org. Actigang!</li>
+                    </ul>
                 </div>
 
                 <div>
-                <h3 className="font-bold text-gray-900 mb-1">Self-Care</h3>
-                <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    • Don’t be afraid to reach out, especially when you have questions or concerns! 
-                </p>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                    • Always prioritize your personal well-being, but please try to inform your Committee and team members regarding any such issues.
-                </p>
+                    <h3 className="font-bold text-brand-black mb-1">Self-Care</h3>
+                    <ul className="list-disc pl-5 space-y-2 text-sm text-brand-black leading-relaxed mb-4">
+                        <li>Don’t be afraid to reach out, especially when you have questions or concerns!</li>
+                        <li>Always prioritize your personal well-being, but please try to inform your Committee and team members regarding any such issues.</li>
+                    </ul>
                 </div>
 
                 <div className="bg-brand-white border-l-4 border-brand-red p-3">
-                <p className="text-sm font-bold text-gray-800 leading-relaxed italic">
-                    This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
-                </p>
+                    <p className="text-sm font-bold text-brand-black leading-relaxed italic">
+                        This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
+                    </p>
                 </div>
             </div>
             </div>
