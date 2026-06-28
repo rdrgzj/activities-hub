@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link } from "react-router-dom";
+// import { Link } from "react-router-dom";
 
 interface Venue {
     title: string;
@@ -64,7 +64,7 @@ export default function Venues() {
             )
         },
         {
-            title: 'UP Integrated School (Under Renov)',
+            title: 'UPIS (Note: Under Renov)',
             content: (
                 <div>
                 </div>
