@@ -60,7 +60,7 @@ export default function SOPs() {
                 <h4 className="font-bold text-brand-black mb-1">Endorsements</h4>
                 <p>Some colleges require the endorsement of an org adviser before reserving a venue. For official endorsements, email Sir Francis George Cabarle (<span className="font-mono bg-gray-100 px-1 rounded">fccabarle@up.edu.ph</span>) or Sir Henry Adorna (<span className="font-mono bg-gray-100 px-1 rounded">hnadorna@up.edu.ph</span>).</p>
             </div>
-            <div className="p-3 bg-gray-50 border-l-4 border-brand-red font-sans text-s text-brand-black rounded-r-lg space-y-1">
+            <div className="p-3 bg-brand-white border-l-4 border-brand-red font-sans text-s text-brand-black rounded-r-lg space-y-1">
                 Note: You may use the{' '}
                 <Link to="/venues" className="font-bold text-brand-red underline hover:text-brand-black transition-colors">
                     Venues
@@ -191,7 +191,7 @@ export default function SOPs() {
                     </p>
                     </div>
 
-                    <div className="bg-brand-white border border-gray-200 rounded-xl p-4">
+                    <div className="bg-brand-white border-l-4 border-brand-red p-3">
                     <p className="text-sm font-bold text-gray-800 leading-relaxed italic">
                         This is a safe space for all. Let’s all be willing to hear everyone's suggestions and/or concerns.
                     </p>
