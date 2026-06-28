@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 interface Category {
     title: string;
@@ -21,36 +22,6 @@ export default function SOPs() {
             <p>• Avoid pinging fellow committee members in the Discord channel unless it is an urgent matter.</p>
             <p>• You may send messages to the Committee Head from 10:00 PM onwards, but immediate replies are not guaranteed.</p>
             <p>• <strong>Primary Platform:</strong> Discord is our main communication platform. Messenger can be used as a backup fallback platform.</p>
-            </div>
-        )
-        },
-        {
-        title: 'Committee Members Directory (to be updated)',
-        content: (
-            <div className="overflow-x-auto border border-black rounded-xl">
-            <table className="w-full text-left text-xs font-sans text-brand-black border-collapse">
-                <thead>
-                <tr className="bg-gray-100 border-b border-black text-brand-black">
-                    <th className="p-3">Name</th>
-                    <th className="p-3">UP E-mail</th>
-                    <th className="p-3">Discord</th>
-                    <th className="p-3">Contact</th>
-                </tr>
-                </thead>
-                <tbody className="divide-y divide-gray-200">
-                <tr><td className="p-3 font-bold ">Gela Macuha</td><td className="p-3">admacuha@up.edu.ph</td><td className="p-3 font-mono">paupau___</td><td className="p-3">0918 275 5766</td></tr>
-                <tr><td className="p-3 font-bold ">Jana Rodriguez</td><td className="p-3">jbrodriguez6@up.edu.ph</td><td className="p-3 font-mono">f.ayeee</td><td className="p-3">0961 077 1072</td></tr>
-                <tr><td className="p-3 font-bold ">Renee Cedol</td><td className="p-3">racedol@up.edu.ph</td><td className="p-3 font-mono">itsririii</td><td className="p-3">0929 466 7752</td></tr>
-                <tr><td className="p-3 font-bold ">Ira Aquino</td><td className="p-3">rtaquino6@up.edu.ph</td><td className="p-3 font-mono">sheanmiki1</td><td className="p-3">0920 835 9271</td></tr>
-                <tr><td className="p-3 font-bold ">Jowee Magturo</td><td className="p-3">jgmagturo@up.edu.ph</td><td className="p-3 font-mono">jw.stn</td><td className="p-3">0976 216 1173</td></tr>
-                <tr><td className="p-3 font-bold ">Erin Celestial</td><td className="p-3">mtcelestial@up.edu.ph</td><td className="p-3 font-mono">svaire</td><td className="p-3">0915 112 0874</td></tr>
-                <tr><td className="p-3 font-bold ">Ariz Alberto</td><td className="p-3">aaalberto1@up.edu.ph</td><td className="p-3 font-mono">maninistis</td><td className="p-3">0976 338 9988</td></tr>
-                <tr><td className="p-3 font-bold ">Jim Chen</td><td className="p-3">jachen@up.edu.ph</td><td className="p-3 font-mono">kero_s3ne</td><td className="p-3">0962 447 5006</td></tr>
-                <tr><td className="p-3 font-bold ">Art Saquilayan</td><td className="p-3">avsaquilayan@up.edu.ph</td><td className="p-3 font-mono">electrocharged</td><td className="p-3">0945 770 2712</td></tr>
-                <tr><td className="p-3 font-bold ">Simwel Pante</td><td className="p-3">sepante1@up.edu.ph</td><td className="p-3 font-mono">altzu</td><td className="p-3">0977 166 3933</td></tr>
-                <tr><td className="p-3 font-bold ">Dayi Yap</td><td className="p-3">dsyap1@up.edu.ph</td><td className="p-3 font-mono">doyeyy</td><td className="p-3">0945 397 9996</td></tr>
-                </tbody>
-            </table>
             </div>
         )
         },
@@ -79,7 +50,7 @@ export default function SOPs() {
             <div className="space-y-4 text-sm font-sans text-brand-black">
             <div>
                 <h4 className="font-bold text-brand-black mb-1">Booking Deadlines</h4>
-                <p>Secure Engineering spaces (DCS, Melchor Hall, SUB) at least 1.5 weeks ahead. For other UPD spaces, secure at least 2.5 weeks ahead.</p>
+                <p>Secure Engineering spaces (DCS, Melchor Hall) at least 2 weeks ahead. For other UPD spaces, secure at least 3 weeks ahead since some of them tend to be more strict for organizations outside their department/college.</p>
             </div>
             <div>
                 <h4 className="font-bold text-brand-black mb-1">Urgency Tip</h4>
@@ -87,7 +58,14 @@ export default function SOPs() {
             </div>
             <div>
                 <h4 className="font-bold text-brand-black mb-1">Endorsements</h4>
-                <p>Some colleges require the endorsement of org advisers before reserving a venue. For official endorsements, email Sir Francis George Cabarle (<span className="font-mono bg-gray-100 px-1 rounded">fccabarle@up.edu.ph</span>) or Sir Henry Adorna (<span className="font-mono bg-gray-100 px-1 rounded">hnadorna@up.edu.ph</span>).</p>
+                <p>Some colleges require the endorsement of an org adviser before reserving a venue. For official endorsements, email Sir Francis George Cabarle (<span className="font-mono bg-gray-100 px-1 rounded">fccabarle@up.edu.ph</span>) or Sir Henry Adorna (<span className="font-mono bg-gray-100 px-1 rounded">hnadorna@up.edu.ph</span>).</p>
+            </div>
+            <div className="p-3 bg-gray-50 border-l-4 border-brand-red font-sans text-s text-brand-black rounded-r-lg space-y-1">
+                Note: You may use the{' '}
+                <Link to="/venues" className="font-bold text-brand-red underline hover:text-brand-black transition-colors">
+                    Venues
+                </Link>{' '}
+                page for your reference regarding colleges' reservation guidelines.
             </div>
             </div>
         )
@@ -96,14 +74,9 @@ export default function SOPs() {
         title: 'Email',
         content: (
             <div className="space-y-3 text-sm font-sans text-brand-black">
-            <p>• Kindly use the Acti Comm's email address for all org-related logistics communications.</p>
-            <div className="p-3 bg-gray-50 border-l-4 border-[#10743C] font-mono text-xs text-gray-700 rounded-r-lg space-y-1">
-                <strong>Email Accounts:</strong> acti.upcursor@gmail.com <br />
-                <strong>Password:</strong> <span className="bg-black text-black px-1.5 py-0.5 rounded">B3st^94ng#</span> <br />
-                <em>*Ping or message the Committee Head to approve the 2FA.</em>
-            </div>
+            <p>• Kindly use the Activities Committee's email address for all org-related logistics communications.</p>
             <p>• Follow standard email etiquette. Update the email signature before sending. Label emails with relevant tags.</p>
-            <p>• Only send an email during <strong>office hours:</strong> 8:00 AM - 5:00 PM</p>
+            <p>• Strictly send an email during <strong>office hours:</strong> 8:00 AM - 5:00 PM</p>
             </div>
         )
         },
@@ -138,7 +111,7 @@ export default function SOPs() {
             </div>
             <div>
                 <h4 className="font-bold mb-1">Pasalo Rules</h4>
-                <p>If you cannot make your assigned event slot, notify the head at least 1 day prior and locate an available substitute switcher. Substitutes are rewarded with <strong>SUGAR points</strong> to reduce renewal fees next term.</p>
+                <p>If you cannot make your assigned event slot, notify the head at least 1 day prior and find an available substitute. Substitutes are rewarded with <strong>SUGAR points</strong> to reduce renewal fees next term.</p>
             </div>
             </div>            
         )
