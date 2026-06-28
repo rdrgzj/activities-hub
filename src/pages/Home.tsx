@@ -1,18 +1,19 @@
-import React from 'react';
+import { Link } from 'react-router-dom';
 
 interface CardProps {
   title: string;
-  description: string;
   size?: 'large' | 'small';
+  link: string;
 }
 
-const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small' }) => {
+const DashboardCard: React.FC<CardProps> = ({ title, size = 'small', link }) => {
   return (
-    <div 
+    <Link 
+      to={link}
       className={`flex flex-col justify-between p-8 border-2 border-black rounded-[2rem] transition-all duration-150 cursor-pointer text-left
         ${size === 'large' 
-          ? 'bg-brand-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
-          : 'bg-brand-white text-brand-black min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
+          ? 'bg-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
+          : 'bg-white text-brand-black min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
         }`}
     >
       <div className="flex flex-col h-full justify-between gap-6">
@@ -20,15 +21,12 @@ const DashboardCard: React.FC<CardProps> = ({ title, description, size = 'small'
           <h3 className={`font-black text-gray-900 mb-2 font-heading ${size === 'large' ? 'text-3xl' : 'text-2xl'}`}>
             {title}
           </h3>
-          <p className="text-sm font-medium text-gray-500 leading-relaxed">
-            {description}
-          </p>
         </div>
         <div className="text-right font-bold text-sm text-brand-red">
           Open →
         </div>
       </div>
-    </div>
+    </Link>
   );
 };
 
@@ -50,24 +48,28 @@ export default function Home() {
       <div className="grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
         <DashboardCard 
           title="View SOPs" 
-          description=""
           size="large"
+          link="/sops"
         />
         <DashboardCard 
           title="Reserve a Venue" 
-          description=""
-        />
-        <DashboardCard 
-          title="Download Forms" 
-          description=""
+          size="small"
+          link="/venues"
         />
         <DashboardCard 
           title="Send an Email" 
-          description=""
+          size="small"
+          link="/emails"
+        />
+        <DashboardCard 
+          title="Download Forms" 
+          size="small"
+          link="/resources"
         />
         <DashboardCard 
           title="Have a Question?" 
-          description=""
+          size="small"
+          link="/faqs"
         />
       </div>
 

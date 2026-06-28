@@ -5,14 +5,12 @@ import actiLogo from '../assets/acti-logo.png';
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
-  // Helper function for clean, reusable desktop navigation active/default states
   const getLinkClass = ({ isActive }: { isActive: boolean }) => {
     return isActive
       ? "text-brand-red border-b-2 border-brand-red pb-1 no-underline"
       : "text-brand-black hover:text-brand-red transition-colors no-underline";
   };
 
-  // Helper function for clean mobile dropdown active/default states
   const getMobileLinkClass = ({ isActive }: { isActive: boolean }) => {
     return isActive
       ? "text-brand-red font-bold no-underline w-full py-1"
@@ -21,10 +19,9 @@ export default function Navbar() {
 
   return (
     <div className="w-full relative z-50">
-      {/* Upper Main Nav Bar */}
       <nav className="flex flex-row items-center justify-between px-8 py-4 w-full">
         
-        {/* Left Side: Logo & Brand Name */}
+        {/* Left Side: Logo */}
         <NavLink to="/" className="flex flex-row items-center gap-3 shrink-0 no-underline">
           <img 
             src={actiLogo} 
@@ -38,7 +35,6 @@ export default function Navbar() {
 
         {/* --- DESKTOP NAVIGATION --- */}
         <div className="hidden md:flex gap-7 items-center font-heading font-bold text-sm tracking-wide shrink-0">
-          {/* 'end' ensures the Home link is only green when precisely on "/" */}
           <NavLink to="/" end className={getLinkClass}>Home</NavLink>
           <NavLink to="/sops" className={getLinkClass}>SOPs</NavLink>
           <NavLink to="/venues" className={getLinkClass}>Venues</NavLink>
