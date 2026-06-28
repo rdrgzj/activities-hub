@@ -31,7 +31,7 @@ export default function SOPs() {
             <div className="space-y-4 text-sm font-sans text-brand-black">
             <div>
                 <h4 className="font-bold  mb-1">General Cleaning (Monthly)</h4>
-                <p>Executed once a month. Every member must attend at least half of the cleanings. The inventory forms must be updated during this cleaning frame.</p>
+                <p>Executed once a month. Every member must attend at least half of the total general cleanings. The inventory forms must be updated during this cleaning frame.</p>
             </div>
             <div>
                 <h4 className="font-bold  mb-1">Weekly Duty Matrix</h4>
