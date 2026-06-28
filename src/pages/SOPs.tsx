@@ -119,13 +119,13 @@ export default function SOPs() {
     ];
     
     return (
-        <div className="max-w-6xl mx-auto px-6 py-12">
+        <div className="max-w-6xl mx-auto px-6 py-12 text-left">
             <div className="mb-12">
-                <h1 className="text-4xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
-                Standard Operating Procedures
+                <h1 className="text-2xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
+                    Standard Operating Procedures
                 </h1>
-                <p className="text-lg text-brand-black max-w-2xl font-sans leading-relaxed">
-                Step-by-step processes for all major logistics workflows. Click any SOP to expand.
+                <p className="text-sm md:text-xl text-brand-black-50 max-w-2xl">
+                    Step-by-step processes for all major logistics workflows. Click any SOP to expand.
                 </p>
 
                 <div className="flex flex-col gap-5 py-10 max-w-3xl mx-auto w-full">
@@ -135,14 +135,14 @@ export default function SOPs() {
                     return (
                         <div 
                         key={index}
-                        className="bg-white border-2 border-black rounded-[1.25rem] transition-all duration-200 overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
+                        className="bg-white border-2 border-black rounded-[1.25rem] transition-all duration-100 overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
                         >
                         <button
                             onClick={() => toggleAccordion(index)}
-                            className="w-full flex items-center justify-between p-6 cursor-pointer font-bold font-heading text-lg text-gray-900 hover:bg-gray-50/50"
+                            className="w-full flex items-center justify-between p-4 md:p-6 cursor-pointer font-heading hover:bg-gray-50/50"
                         >
-                            <span>{sop.title}</span>
-                            <span className={`text-xl transition-transform duration-200 ${isOpen ? 'rotate-90' : ''}`}>
+                            <span className="text-left text-sm md:text-xl">{sop.title}</span>
+                            <span className={`text-base md:text-xl transition-transform duration-200 ${isOpen ? 'rotate-90' : ''}`}>
                             &gt;
                             </span>
                         </button>

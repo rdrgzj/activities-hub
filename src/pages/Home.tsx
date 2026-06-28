@@ -18,7 +18,7 @@ const DashboardCard: React.FC<CardProps> = ({ title, size = 'small', link }) => 
     >
       <div className="flex flex-col h-full justify-between gap-6">
         <div>
-          <h3 className={`font-black text-gray-900 mb-2 font-heading ${size === 'large' ? 'text-3xl' : 'text-2xl'}`}>
+          <h3 className={`text-brand-black mb-2 font-heading ${size === 'large' ? 'text-2xl md:text-3xl' : 'text-l md:text-2xl'}`}>
             {title}
           </h3>
         </div>
@@ -36,10 +36,10 @@ export default function Home() {
       
       {/* Title Header */}
       <div className="mb-12">
-        <h1 className="text-4xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
+        <h1 className="text-3xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
           WELCOME TO THE ACTIVITIES HUB!
         </h1>
-        <p className="text-lg text-brand-black-50 max-w-2xl font-medium leading-relaxed">
+        <p className="text-base md:text-xl text-brand-black-50 max-w-2xl">
           Your central reference for logistics operations.
         </p>
       </div>
