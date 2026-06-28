@@ -39,7 +39,7 @@ export default function Home() {
       {/* Title Header */}
       <div className="mb-12">
         <h1 className="text-4xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
-          WELCOME TO THE LOGISTICS HUB!
+          WELCOME TO THE ACTIVITIES HUB!
         </h1>
         <p className="text-lg text-brand-black-50 max-w-2xl font-medium leading-relaxed">
           Your central reference for logistics operations.
