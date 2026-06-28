@@ -15,15 +15,17 @@ export default function SOPs() {
 
     const sopsList: Category[] = [
         {
-        title: 'General Rules & Working Hours',
-        content: (
-            <div className="space-y-4 text-sm font-sans text-brand-black">
-            <p>• <strong>Official Working Hours:</strong> Monday to Saturday, 7:00 AM – 10:00 PM.</p>
-            <p>• Avoid pinging fellow committee members in the Discord channel unless it is an urgent matter.</p>
-            <p>• You may send messages to the Committee Head from 10:00 PM onwards, but immediate replies are not guaranteed.</p>
-            <p>• <strong>Primary Platform:</strong> Discord is our main communication platform. Messenger can be used as a backup fallback platform.</p>
-            </div>
-        )
+            title: 'General Rules & Working Hours',
+            content: (
+                <div className="space-y-4 text-sm font-sans text-brand-black">
+                    <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                        <li><strong>Official Working Hours:</strong> Monday to Saturday, 7:00 AM – 10:00 PM.</li>
+                        <li>Avoid pinging fellow committee members in the Discord channel unless it is an urgent matter.</li>
+                        <li>You may send messages to the Committee Head from 10:00 PM onwards, but immediate replies are not guaranteed.</li>
+                        <li><strong>Primary Platform:</strong> Discord is our main communication platform. Messenger can be used as a backup fallback platform.</li>
+                    </ul>
+                </div>
+            )
         },
         {
         title: 'Tambayan Maintenance',
@@ -34,8 +36,13 @@ export default function SOPs() {
                 <p>Executed once a month. Every member must attend at least half of the total general cleanings. The inventory forms must be updated during this cleaning frame.</p>
             </div>
             <div>
-                <h4 className="font-bold  mb-1">Weekly Duty Matrix</h4>
-                <p>Three members assigned per week. <strong>Friday Cleaners:</strong> Max of two members. <strong>Whenever Cleaners:</strong> Remaining members finish tasks anytime Mon–Thurs. Expected load is 4 to 5 instances per member each semester. Ping the Head in the Discord thread with photo proof upon completion.</p>
+                <h4 className="font-bold  mb-1">Weekly Tambayan Cleaning</h4>
+                <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                    <li>Three members assigned per week.</li>
+                    <li><strong>Friday Cleaners:</strong> Max of two members. </li>
+                    <li><strong>Whenever Cleaners:</strong> Remaining members can clean anytime from Mon–Thurs.</li>
+                    <li>Send the proof in the Discord thread upon completion.</li>
+                </ul>
             </div>
             <div>
                 <h4 className="font-bold  mb-1">Day-to-Day Maintenance</h4>
@@ -74,9 +81,11 @@ export default function SOPs() {
         title: 'Email',
         content: (
             <div className="space-y-3 text-sm font-sans text-brand-black">
-            <p>• Kindly use the Activities Committee's email address for all org-related logistics communications.</p>
-            <p>• Follow standard email etiquette. Update the email signature before sending. Label emails with relevant tags.</p>
-            <p>• Strictly send an email during <strong>office hours:</strong> 8:00 AM - 5:00 PM</p>
+                <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                    <li>Kindly use the Activities Committee's email address for all org-related logistics communications.</li>
+                    <li>Follow standard email etiquette. Update the email signature before sending. Label emails with relevant tags.</li>
+                    <li>Strictly send an email during <strong>office hours:</strong> 8:00 AM - 5:00 PM</li>
+                </ul>
             </div>
         )
         },
@@ -84,10 +93,12 @@ export default function SOPs() {
         title: 'Procurement of Materials',
         content: (
             <div className="space-y-3 text-sm font-sans text-brand-black">
-            <p>• Use the Logistics Procurement Template as your main tracker for your respective team’s logistical needs.</p>
-            <p>• Kindly Make a Copy of the Template Sheet and rename it to your respective team/event’s name (e.g., <code>Halloween Party - Recre Team</code>).</p>
-            <p>• Move the sheet to your team’s folder for easy access. Insert the link of receipt images in the Receipts Section for reimbursement.</p>
-            <p>• <strong>TAOB Protocol:</strong> Team &gt; Acti &gt; Org &gt; Buy. Check with your team first, then fellow Acti members, then ask on Discord (<code>genchat</code>/<code>general-lf</code>). If all choices fail, buy the item (consult with Finance Managers regarding the budget first).</p>
+                <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                    <li>Use the Logistics Procurement Template as your main tracker for your respective team’s logistical needs.</li>
+                    <li>Kindly Make a Copy of the Template Sheet and rename it to your respective team/event’s name (e.g., <code>Halloween Party - Recre Team</code>).</li>
+                    <li>Move the sheet to your team’s folder for easy access. Insert the link of receipt images in the Receipts Section for reimbursement.</li>
+                    <li><strong>TAOB Protocol:</strong> Team &gt; Acti &gt; Org &gt; Buy. Check with your team first, then fellow Acti members, then ask on Discord (<code>genchat</code>/<code>general-lf</code>). If all choices fail, buy the item (consult with Finance Managers regarding the budget first).</li>
+                </ul>
             </div>
         )
         },
@@ -95,9 +106,11 @@ export default function SOPs() {
         title: 'Reimbursement',
         content: (
             <div className="space-y-3 text-sm font-sans text-brand-black">
-            <p>• Before making any purchases, make sure that it is cleared with the team's Finance Manager.</p>
-            <p>• Ensure that the budget proposal is agreed upon with your respective Finance Managers before procuring materials to avoid conflicts.</p>
-            <p>• Refer to Finance’s SOPs for this semester for their budget proposal and reimbursement guidelines.</p>
+                <ul className="list-disc pl-5 space-y-2 leading-relaxed">
+                    <li>Before making any purchases, make sure that it is cleared with the team's Finance Manager.</li>
+                    <li>Ensure that the budget proposal is agreed upon with your respective Finance Managers before procuring materials to avoid conflicts.</li>
+                    <li>Refer to Finance’s SOPs for this semester for their budget proposal and reimbursement guidelines.</li>
+                </ul>
             </div>
         )
         },
