@@ -72,7 +72,7 @@ export default function SOPs() {
                 <Link to="/venues" className="font-bold text-brand-red underline hover:text-brand-black transition-colors">
                     Venues
                 </Link>{' '}
-                page for your reference regarding colleges' reservation guidelines.
+                page for your reference regarding the reservation guidelines in different colleges.
             </div>
             </div>
         )
