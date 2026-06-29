@@ -26,8 +26,6 @@ export default function Emails() {
                         <div className="text-brand-black text-xs md:text-sm border border-gray-500 rounded p-3 whitespace-pre-line leading-relaxed">
                         Good day, <span className="text-brand-red">{'{Name of Recipient / Office / Organization}'}</span>,
                         <br /><br />
-                        I hope this email finds you well.
-                        <br /><br />
                         I am writing on behalf of the UP CURSOR to <span className="text-brand-red">{'{state your main purpose clearly and concisely, e.g., inquire about..., coordinate regarding..., follow up on...}'}</span>.
                         <br /><br />
                         <span className="text-brand-red">{'{Provide necessary details such as date of event, number of attendees, or any relevant details. Keep it brief and easy to read.}'}</span>
