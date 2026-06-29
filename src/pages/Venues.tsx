@@ -110,6 +110,9 @@ export default function Venues() {
                     );
                 })}
             </div>
+            <div>
+                [Credits section .. to edit]
+            </div>
         </div>
     )
 
