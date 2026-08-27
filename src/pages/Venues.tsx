@@ -912,7 +912,7 @@ export default function Venues() {
 
             <div className="mt-12 text-sm text-gray-500 border-t border-gray-200 pt-6">
                 <p>
-                    👑 Venue guidelines lovingly compiled across generations — from Renzo Pangan 
+                    Venue guidelines lovingly compiled across generations — from Renzo Pangan 
                     (Activities Committee Head '24–'25) to Angela Macuha (Activities Committee Head '25–'26), and now to Jana Rodriguez (Activities Committee Head '26–'27).
                     We stand on the shoulders of overworked Sexies 💚
                 </p>
