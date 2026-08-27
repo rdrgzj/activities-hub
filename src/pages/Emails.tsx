@@ -14,7 +14,7 @@ export default function Emails() {
                 <h2 className="text-2xl font-heading text-brand-black mt-10 mb-2">
                 Email Template
                 </h2>
-                <div className="max-w-3xl mx-auto p-7 text-lg font-sans border border-brand-red rounded-[1.25rem]">
+                <div className="bg-white border-2 border-black rounded-[1.25rem] p-4 md:p-8 text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]">
                     <div>
                         <p className="text-gray-500 mb-1">Subject Line</p>
                         <p className="text-brand-black text-xs md:text-sm border border-gray-500 rounded p-3">

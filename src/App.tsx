@@ -5,6 +5,7 @@ import SOPs from './pages/SOPs';
 import Emails from './pages/Emails';
 import Venues from './pages/Venues';
 import FAQs from './pages/FAQs';
+import Resources from './pages/Resources';
 
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
             <Route path="/venues" element={<Venues />} />
             <Route path="/emails" element={<Emails />} />
             <Route path="/faqs" element={<FAQs />} />
+            <Route path="/resources" element={<Resources />} />
           </Routes>
         </div>
       </div>
