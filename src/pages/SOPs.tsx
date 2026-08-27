@@ -65,7 +65,7 @@ export default function SOPs() {
             </div>
             <div>
                 <h4 className="font-bold text-brand-black mb-1">Endorsements</h4>
-                <p>Some colleges require the endorsement of an org adviser before reserving a venue. For official endorsements, email Sir Francis George Cabarle (<span className="font-mono bg-gray-100 px-1 rounded">fccabarle@up.edu.ph</span>) or Sir Henry Adorna (<span className="font-mono bg-gray-100 px-1 rounded">hnadorna@up.edu.ph</span>).</p>
+                <p>Some colleges require the endorsement of an org adviser before reserving a venue. For official endorsements, email Prof. Paul Rossener Regonia (<span className="font-mono bg-gray-100 px-1 rounded">prregonia@dcs.upd.edu.ph</span>) or Prof. Henry Adorna (<span className="font-mono bg-gray-100 px-1 rounded">hnadorna@up.edu.ph</span>).</p>
             </div>
             <div className="p-3 bg-brand-white border-l-4 border-brand-red font-sans text-s text-brand-black rounded-r-lg space-y-1">
                 Note: You may use the{' '}
