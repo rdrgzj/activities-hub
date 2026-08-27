@@ -1,32 +1,33 @@
 import { FiExternalLink } from "react-icons/fi";
 
-// 1. Keep all your links in one configuration object
+// Configuration object with all links grouped by category
 const LINKS = {
-    venueForms: {
-        dcs: "https://drive.google.com/file/d/1AkPQEfg6Iz_U0L7tyY1WiFHc0KK0N99o/view?usp=sharing",
-        upCursorLetter: "https://docs.google.com/document/d/1ug976-sDELDGHl2_juQdXaMMPVjOYoJrgf68gQEkPRo/edit?usp=sharing"
-    },
-    external: {
-        drive: "#",
-        directory: "#",
+    activitiesCommittee: {
         cleaning: "#",
         procurement: "#",
-        inventory: "#",
-        spacesDir: "#"
+        inventory: "https://drive.google.com/open?id=1bUSweg3iGS_O_4Ld6gDRQJf281jT0ef06UU2OvxpbGs&usp=drive_copy",
+    },
+    venueForms: {
+        dcs: "https://drive.google.com/file/d/1AkPQEfg6Iz_U0L7tyY1WiFHc0KK0N99o/view?usp=sharing",
+        upCursorLetter: "https://docs.google.com/document/d/1ug976-sDELDGHl2_juQdXaMMPVjOYoJrgf68gQEkPRo/edit?usp=sharing",
+        stat: "https://drive.google.com/open?id=1ni_zPpLBHVmNrS8WQvbjF8zk5UBUAGlO&usp=drive_copy"
+    },
+    external: {
+        spacesDir: "https://oica.upd.edu.ph/culture-arts-in-up-diliman/cultural-facilities/multi-purpose-spaces/?phrase=2026",
+        orgGuide: "https://drive.google.com/open?id=1zYTBhJ8bodPi6YIoZz_dvHCKexEkSzr5&usp=drive_copy"
     }
 };
 
-// Helper component using the same icon for all links as requested
-function ResourceCard({ title, url }: { title: string, url: string }) {
+function ResourceCard({ title, url }: { title: string; url: string }) {
     return (
-        <a 
-            href={url} 
-            target="_blank" 
+        <a
+            href={url}
+            target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-between p-5 bg-white border-2 border-black rounded-[1.25rem] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-gray-50 transition-all cursor-pointer group"
         >
             <span className="font-bold text-brand-black group-hover:underline">{title}</span>
-            <FiExternalLink className="text-xl text-brand-black" />
+            <FiExternalLink className="text-xl text-brand-black flex-shrink-0 ml-4" />
         </a>
     );
 }
@@ -43,25 +44,41 @@ export default function Resources() {
                 </p>
             </div>
 
-            {/* Venue Forms Section */}
             <div className="space-y-4">
-                <h2 className="text-xl font-heading text-brand-black font-bold">Venue Reservation Forms</h2>
+                <h2 className="text-xl font-heading text-brand-black font-bold">
+                    Activities Committee Files
+                </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
-                    <ResourceCard title="DCS Form" url={LINKS.venueForms.dcs} />
-                    <ResourceCard title="UP CURSOR Letter Template" url={LINKS.venueForms.upCursorLetter} />
+                    <ResourceCard title="Cleaning Schedule" url={LINKS.activitiesCommittee.cleaning} />
+                    <ResourceCard title="Logistics Procurement Template" url={LINKS.activitiesCommittee.procurement} />
+                    <ResourceCard title="Tambayan Inventory" url={LINKS.activitiesCommittee.inventory} />
                 </div>
             </div>
 
-            {/* External Links Section */}
             <div className="space-y-4">
-                <h2 className="text-xl font-heading text-brand-black font-bold">External Links</h2>
+                <h2 className="text-xl font-heading text-brand-black font-bold">
+                    Venue Reservation Forms
+                </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
-                    <ResourceCard title="Activities Committee GDrive" url={LINKS.external.drive} />
-                    <ResourceCard title="Committee Directory" url={LINKS.external.directory} />
-                    <ResourceCard title="Cleaning Schedule" url={LINKS.external.cleaning} />
-                    <ResourceCard title="Logistics Procurement Template" url={LINKS.external.procurement} />
-                    <ResourceCard title="Tambayan Inventory" url={LINKS.external.inventory} />
-                    <ResourceCard title="UPD's Directory of Multi-Purpose Spaces" url={LINKS.external.spacesDir} />
+                    <ResourceCard title="UP CURSOR Letter Template" url={LINKS.venueForms.upCursorLetter} />
+                    <ResourceCard title="DCS Form" url={LINKS.venueForms.dcs} />
+                    <ResourceCard title="Stat Rental Request Form" url={LINKS.venueForms.stat} />
+                </div>
+            </div>
+
+            <div className="space-y-4">
+                <h2 className="text-xl font-heading text-brand-black font-bold">
+                    External Links
+                </h2>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
+                    <ResourceCard
+                        title="UPD's Directory of Multi-Purpose Spaces"
+                        url={LINKS.external.spacesDir}
+                    />
+                    <ResourceCard
+                        title="Organization Activity Guide"
+                        url={LINKS.external.orgGuide}
+                    />
                 </div>
             </div>
         </div>
