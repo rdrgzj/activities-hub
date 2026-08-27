@@ -907,8 +907,12 @@ export default function Venues() {
                 </div>
             </div>
 
-            <div className="mt-12 text-center text-sm text-gray-500">
-                [Credits section .. to edit]
+            <div className="mt-12 text-sm text-gray-500">
+                <p>
+                    Venue guidelines lovingly compiled across generations — from Renzo Pangan 
+                    (Activities Committee Head '24–'25) to Angela Macuha (Activities Committee Head '25–'26), and now to Jana Rodriguez (Activities Committee Head '26–'27).
+                    We stand on the shoulders of overworked Sexies 💚
+                </p>
             </div>
         </div>
     );
