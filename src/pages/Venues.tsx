@@ -456,7 +456,15 @@ export default function Venues() {
 
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
                         <h4 className="font-semibold text-gray-800 mb-1 text-base ">Contact Information</h4>
-                        <p><strong>Email:</strong> enggreservation.melchorhall@coe.upd.edu.ph</p>
+                        <p><strong>Email:</strong> {" "}
+                                <span 
+                                    style={{ 
+                                        wordBreak: "break-all", 
+                                        overflowWrap: "break-word",
+                                    }}
+                                >
+                                    enggreservation.melchorhall@coe.upd.edu.ph
+                                </span>{" "}</p>
                     </div>
 
                     {/* NOTES BY RENZO PANGAN */}
