@@ -487,37 +487,46 @@ export default function Venues() {
             title: 'Palma Hall',
             content: (
                 <div className="bg-white text-xs md:text-sm">
-                    <h3 className="font-semibold text-gray-800 mb-3 text-base pb-2">
-                        Reservation Process
-                    </h3>
-                    
-                    <ol className="list-decimal list-inside space-y-2 text-gray-700 mb-4">
-                        <li className="pl-1">
-                            <span className="font-medium">Check availability:</span> Contact the Computer Lab (PH 115/117) to check slots and make a tentative reservation.
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Fill out forms:</span> Complete the <a href="https://kssp.upd.edu.ph/images/Facilities/PH400_Reservation_form_40.pdf" className="text-blue-600 underline">Reservation Form</a>.
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Draft request letter:</span> Prepare letter addressed to the coordinator, Dr. Jake Cadag, requesting use of the room.
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Secure signatures:</span> Have your organization's advisor sign both (1) reservation form  and (2) request letter.
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Submit documents:</span> Drop off physical copies of both signed documents at the Palma Hall Computer Lab (PH 115/117).
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Make payment:</span> Pay the required fees at the UPD Cash Office (located near Area 2).
-                        </li>
-                        <li className="pl-1">
-                            <span className="font-medium">Confirm reservation:</span> Return to the Computer Lab and show the staff your official receipt to finalize.
-                        </li>
-                    </ol>
+                    <div>
+                        <h4 className="font-semibold text-base mb-1">Reservation Process</h4>
+                        <ol className="list-decimal pl-5 space-y-2">
+                            <li>
+                                <strong>Check Availability</strong>
+                                <p className="mt-1">Contact the Computer Lab (PH 115/117) to check slots and make a tentative reservation.</p>
+                            </li>
+                            <li>
+                                <strong>Fill Out Forms</strong>
+                                <p className="mt-1">Complete the <a href="https://kssp.upd.edu.ph/images/Facilities/PH400_Reservation_form_40.pdf" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Reservation Form</a>.</p>
+                            </li>
+                            <li>
+                                <strong>Draft Request Letter</strong>
+                                <p className="mt-1">Prepare a letter addressed to the coordinator, Dr. Jake Cadag, requesting use of the room.</p>
+                            </li>
+                            <li>
+                                <strong>Secure Signatures</strong>
+                                <ul className="list-disc pl-5 mt-1 space-y-1">
+                                    <li>Have your organization's advisor sign the <strong>reservation form</strong>.</li>
+                                    <li>Have your organization's advisor sign the <strong>request letter</strong>.</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <strong>Submit Documents</strong>
+                                <p className="mt-1">Drop off physical copies of both signed documents at the Palma Hall Computer Lab (PH 115/117).</p>
+                            </li>
+                            <li>
+                                <strong>Make Payment</strong>
+                                <p className="mt-1">Pay the required fees at the UPD Cash Office (located near Area 2).</p>
+                            </li>
+                            <li>
+                                <strong>Confirm Reservation</strong>
+                                <p className="mt-1">Return to the Computer Lab and show the staff your official receipt to finalize.</p>
+                            </li>
+                        </ol>
+                    </div>
 
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
-                        <h4 className="font-semibold text-gray-800 mb-1 text-base ">Contact Information</h4>
-                        <p><strong>Email:</strong> complab@kssp.upd.edu.ph</p>
+                        <h4 className="font-semibold text-gray-800 mb-1 text-base">Contact Information</h4>
+                        <p><strong>Email:</strong> <a href="mailto:complab@kssp.upd.edu.ph" className="text-blue-600 underline">complab@kssp.upd.edu.ph</a></p>
                         <p><strong>Phone:</strong> (+63 2) 89818500 local 2432/2433</p>
                         <p className="mt-1 text-xs text-gray-500">💡 Tip: Visit PH 115/117 directly if response times are slow.</p>
                     </div>
