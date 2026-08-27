@@ -392,7 +392,17 @@ export default function Venues() {
                         <h4 className="font-semibold text-base mb-1">Reservation Process</h4>
                         <ol className="list-decimal pl-5 space-y-2">
                             <li>
-                                <strong>Check Venue Availability:</strong> Send an email to <strong>enggreservation.melchorhall@coe.upd.edu.ph</strong> to inquire about availability.
+                                <strong>Check Venue Availability:</strong> Send an email to{" "}
+                                <span 
+                                    style={{ 
+                                        wordBreak: "break-all", 
+                                        overflowWrap: "break-word",
+                                        fontWeight: "bold"
+                                    }}
+                                >
+                                    enggreservation.melchorhall@coe.upd.edu.ph
+                                </span>{" "}
+                                to inquire about availability.
                             </li>
                             <li>
                                 <strong>Submit Reservation Requirements:</strong> Submit your reservation at least 1 week before the event. Address your request letter/permit to the appropriate official:
