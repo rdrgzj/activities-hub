@@ -92,7 +92,6 @@ export default function Venues() {
                                     </tr>
                                 </thead>
                                 <tbody className="divide-y divide-gray-100">
-                                    {/* Conference Hall & Seminar Rooms A & B */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Conference Hall & Seminar Rooms A & B <span className="font-normal text-xs text-gray-500">(Capacity: 150 persons)</span></td>
                                     </tr>
@@ -112,7 +111,6 @@ export default function Venues() {
                                         <td className="p-2 text-center font-medium">₱12,320</td>
                                     </tr>
 
-                                    {/* Conference Hall */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Conference Hall <span className="font-normal text-xs text-gray-500">(Capacity: 100 persons)</span></td>
                                     </tr>
@@ -132,7 +130,6 @@ export default function Venues() {
                                         <td className="p-2 text-center font-medium">₱7,040</td>
                                     </tr>
 
-                                    {/* Dining Room (Non-Aircon) */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Dining Room (Non-Aircon) <span className="font-normal text-xs text-gray-500">(Capacity: 70 persons, tables and chairs included)</span></td>
                                     </tr>
@@ -149,7 +146,6 @@ export default function Venues() {
                                         <td className="p-2 border-r border-gray-200 text-center font-medium" colSpan={2}>₱3,170</td>
                                     </tr>
 
-                                    {/* Seminar Rooms A & B Combined */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Seminar Rooms A & B Combined <span className="font-normal text-xs text-gray-500">(Capacity: 50 persons)</span></td>
                                     </tr>
@@ -169,7 +165,6 @@ export default function Venues() {
                                         <td className="p-2 text-center font-medium">₱5,280</td>
                                     </tr>
 
-                                    {/* Seminar Room C */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Seminar Room C <span className="font-normal text-xs text-gray-500">(Capacity: 20-40 persons)</span></td>
                                     </tr>
@@ -189,7 +184,6 @@ export default function Venues() {
                                         <td className="p-2 text-center font-medium">₱3,520</td>
                                     </tr>
 
-                                    {/* Seminar Room A or B */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Seminar Room A or B <span className="font-normal text-xs text-gray-500">(Capacity: 10-15 persons)</span></td>
                                     </tr>
@@ -209,14 +203,13 @@ export default function Venues() {
                                         <td className="p-2 text-center font-medium">₱2,640</td>
                                     </tr>
 
-                                    {/* Seminar Room D */}
                                     <tr className="bg-gray-50 font-semibold">
                                         <td className="p-2 border-r border-gray-200" colSpan={3}>Seminar Room D <span className="font-normal text-xs text-gray-500">(Capacity: 10-15 persons)</span></td>
                                     </tr>
                                     <tr>
                                         <td className="p-2 border-r border-gray-200 pl-4">First 3 Hours</td>
-                                        <td className="p-2 border-r border-gray-200 text-center">₱ 616</td>
-                                        <td className="p-2 text-center">₱ 1,232</td>
+                                        <td className="p-2 border-r border-gray-200 text-center">₱616</td>
+                                        <td className="p-2 text-center">₱1,232</td>
                                     </tr>
                                     <tr>
                                         <td className="p-2 border-r border-gray-200 pl-4">Succeeding Hr.</td>
@@ -455,16 +448,17 @@ export default function Venues() {
                     </div>
 
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
-                        <h4 className="font-semibold text-gray-800 mb-1 text-base ">Contact Information</h4>
-                        <p><strong>Email:</strong> {" "}
-                                <span 
-                                    style={{ 
-                                        wordBreak: "break-all", 
-                                        overflowWrap: "break-word",
-                                    }}
-                                >
-                                    enggreservation.melchorhall@coe.upd.edu.ph
-                                </span>{" "}</p>
+                        <h4 className="font-semibold text-gray-800 mb-1 text-base">Contact Information</h4>
+                        <p><strong>Email:</strong>{" "}
+                            <span 
+                                style={{ 
+                                    wordBreak: "break-all", 
+                                    overflowWrap: "break-word",
+                                }}
+                            >
+                                enggreservation.melchorhall@coe.upd.edu.ph
+                            </span>
+                        </p>
                     </div>
 
                     {/* NOTES BY RENZO PANGAN */}
@@ -502,9 +496,9 @@ export default function Venues() {
         },
         {
             id: "palma-hall",
-            title: 'Palma Hall',
+            title: "Palma Hall",
             content: (
-                <div className="bg-white text-xs md:text-sm">
+                <div className="space-y-4 text-sm">
                     <div>
                         <h4 className="font-semibold text-base mb-1">Reservation Process</h4>
                         <ol className="list-decimal pl-5 space-y-2">
@@ -542,6 +536,18 @@ export default function Venues() {
                         </ol>
                     </div>
 
+                    <div>
+                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
+                        <ul className="list-disc pl-5 space-y-2">
+                            <li>
+                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
+                            </li>
+                            <li>
+                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
+                            </li>
+                        </ul>
+                    </div>
+
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
                         <h4 className="font-semibold text-gray-800 mb-1 text-base">Contact Information</h4>
                         <p><strong>Email:</strong> <a href="mailto:complab@kssp.upd.edu.ph" className="text-blue-600 underline">complab@kssp.upd.edu.ph</a></p>
@@ -553,7 +559,7 @@ export default function Venues() {
         },
         {
             id: "school-of-stats",
-            title: 'School of Statistics',
+            title: "School of Statistics",
             content: (
                 <div className="space-y-4 text-sm">
                     <div>
@@ -651,7 +657,7 @@ export default function Venues() {
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Blackout Dates (Not Available for Rental)</h4>
-                        <ul className="list-disc pl-5 space-y-1 text-xs md:text-sm">
+                        <ul className="list-disc pl-5 space-y-1">
                             <li>Registration period</li>
                             <li>First week of classes (per semester)</li>
                             <li>Last week of classes (per semester)</li>
@@ -662,7 +668,7 @@ export default function Venues() {
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Rules and Regulations</h4>
-                        <ul className="list-disc pl-5 space-y-1.5 text-xs md:text-sm">
+                        <ul className="list-disc pl-5 space-y-1.5">
                             <li>Keep the venue clean and orderly.</li>
                             <li>Avoid generating noise that will disturb offices.</li>
                             <li>Take care of all properties — renters are responsible for damages to properties, equipment, furniture, and other facilities incurred during the rental.</li>
@@ -676,8 +682,8 @@ export default function Venues() {
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Cancellation / Emergency</h4>
-                        <p className="text-xs text-gray-600 mb-1">In case of emergency, you may either:</p>
-                        <ul className="list-disc pl-5 space-y-1 text-xs md:text-sm">
+                        <p className="mb-1">In case of emergency, you may either:</p>
+                        <ul className="list-disc pl-5 space-y-1">
                             <li>Re-schedule your reservation to another date (subject to availability), or</li>
                             <li>Request a full refund of your downpayment.</li>
                         </ul>
@@ -685,14 +691,14 @@ export default function Venues() {
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Ocular Inspection & Parking</h4>
-                        <p className="text-sm"><strong>Ocular Inspection:</strong> Allowed during office hours. Visit the UP School of Statistics Admin Office and look for Sir RR or Ate Liza.</p>
-                        <p className="text-sm mt-2"><strong>Parking:</strong> Available on a first-come, first-served basis for faculty, staff, students, and clients. Participants may also use parking, subject to availability.</p>
+                        <p><strong>Ocular Inspection:</strong> Allowed during office hours. Visit the UP School of Statistics Admin Office and look for Sir RR or Ate Liza.</p>
+                        <p className="mt-2"><strong>Parking:</strong> Available on a first-come, first-served basis for faculty, staff, students, and clients. Participants may also use parking, subject to availability.</p>
                     </div>
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Liability & Right to Stop Activity</h4>
-                        <p className="text-sm"><strong>Liability:</strong> The School is not liable for any injury, damage, or loss resulting from or during the activity.</p>
-                        <p className="text-sm mt-2"><strong>Right to Stop Activity:</strong> The School reserves the right to stop the activity if organizers fail to comply with the terms and conditions.</p>
+                        <p><strong>Liability:</strong> The School is not liable for any injury, damage, or loss resulting from or during the activity.</p>
+                        <p className="mt-2"><strong>Right to Stop Activity:</strong> The School reserves the right to stop the activity if organizers fail to comply with the terms and conditions.</p>
                     </div>
 
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
@@ -705,7 +711,7 @@ export default function Venues() {
         },
         {
             id: "student-union",
-            title: 'Student Union Building (SUB)',
+            title: "Student Union Building (SUB)",
             content: (
                 <div className="space-y-4 text-sm">
                     <div>
@@ -835,12 +841,12 @@ export default function Venues() {
                                 <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
                             </li>
                         </ul>
-                        <p className="mt-2 text-sm">Mondays to Saturdays – 8:00 AM to 8:00 PM <br /><em className="text-xs text-gray-500">Closed on Sundays and Holidays</em></p>
+                        <p className="mt-2">Mondays to Saturdays – 8:00 AM to 8:00 PM <br /><em className="text-xs text-gray-500">Closed on Sundays and Holidays</em></p>
                     </div>
 
                     <div>
                         <h4 className="font-semibold text-base mb-1">Reminders</h4>
-                        <ul className="list-disc pl-5 space-y-1 text-xs md:text-sm">
+                        <ul className="list-disc pl-5 space-y-1">
                             <li>Your approved AAF is not an automatic reservation; you must still secure a venue through OSPA.</li>
                             <li>Please understand if you are unable to secure a room (availability is not guaranteed).</li>
                             <li>Avoid room hoarding, be mindful of your room use hours.</li>
@@ -872,14 +878,12 @@ export default function Venues() {
                     How to reserve and what to prepare in different UPD buildings.
                 </p>
 
-                {/* Scroll Reminder */}
                 <div className="flex items-center justify-between text-xs text-gray-500 mb-1.5 px-0.5">
                     <span className="italic flex items-center gap-1 text-[11px] text-gray-400">
                         Scroll right for more buildings ➔
                     </span>
                 </div>
 
-                {/* Horizontal Scrolling Chips */}
                 <div className="flex gap-2 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                     {venueList.map((venue) => (
                         <button
@@ -897,7 +901,6 @@ export default function Venues() {
                 </div>
             </div>
 
-            {/* SINGLE ACTIVE VENUE CARD DISPLAY */}
             <div className="bg-white border-2 border-black rounded-[1.25rem] p-4 md:p-8 text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]">
                 <h2 className="text-base md:text-2xl font-heading font-bold border-b-2 border-black pb-2 md:pb-3 mb-4">
                     {currentVenue.title}
@@ -907,9 +910,9 @@ export default function Venues() {
                 </div>
             </div>
 
-            <div className="mt-12 text-sm text-gray-500">
+            <div className="mt-12 text-sm text-gray-500 border-t border-gray-200 pt-6">
                 <p>
-                    Venue guidelines lovingly compiled across generations — from Renzo Pangan 
+                    👑 Venue guidelines lovingly compiled across generations — from Renzo Pangan 
                     (Activities Committee Head '24–'25) to Angela Macuha (Activities Committee Head '25–'26), and now to Jana Rodriguez (Activities Committee Head '26–'27).
                     We stand on the shoulders of overworked Sexies 💚
                 </p>
