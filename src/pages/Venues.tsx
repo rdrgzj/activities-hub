@@ -325,7 +325,7 @@ export default function Venues() {
                                 <ul className="list-disc pl-5 mt-1 space-y-1">
                                     <li>
                                         <strong>Request Letter:</strong> Addressed to Dr. Jose Regin F. Regidor (ICE Director), signed by your adviser. 
-                                        (<a href="https://docs.google.com/document/d/1ug976-sDELDGHl2_juQdXaMMPVjOYoJrgf68gQEkPRo/edit?tab=t.0" className="text-blue-600 underline">UP CURSOR Letter Template</a>)
+                                        (<a href="https://docs.google.com/document/d/1ug976-sDELDGHl2_juQdXaMMPVjOYoJrgf68gQEkPRo/edit?tab=t.0" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">UP CURSOR Letter Template</a>)
                                     </li>
                                     <li>
                                         <strong>Approved Field Activity Form: </strong> 
