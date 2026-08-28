@@ -3,8 +3,8 @@ import { FiExternalLink } from "react-icons/fi";
 // Configuration object with all links grouped by category
 const LINKS = {
     activitiesCommittee: {
-        cleaning: "#",
-        procurement: "#",
+        cleaning: "https://docs.google.com/spreadsheets/d/1UYUekmRJ1jmqKtlb68K0LQ1az9GSg_vMS9h7ft7WqzY/edit?gid=0#gid=0",
+        procurement: "https://docs.google.com/spreadsheets/d/10tlTpPp7OZw-p-dqpKJcBlrO7hmwdS23kKqAkeBFDjE/edit?gid=1798135399#gid=1798135399",
         inventory: "https://drive.google.com/open?id=1bUSweg3iGS_O_4Ld6gDRQJf281jT0ef06UU2OvxpbGs&usp=drive_copy",
     },
     venueForms: {
