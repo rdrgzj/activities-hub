@@ -30,6 +30,8 @@ export default function Emails() {
                         <br /><br />
                         <span className="text-brand-red">{'{Provide necessary details such as date of event, number of attendees, or any relevant details. Keep it brief and easy to read.}'}</span>
                         <br /><br />
+                        <span className="text-brand-red">{'{Include the request to use necessary equipments such as projectors, sound systems, etc.}'}</span>
+                        <br /><br />
                         <span className="text-brand-red">{'{Mention any attached files if applicable.}'}</span>
                         <br /><br />
                         We look forward to hearing from you. Thank you very much!
