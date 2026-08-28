@@ -57,7 +57,7 @@ export default function Home() {
           link="/emails"
         />
         <DashboardCard 
-          title="Resources" 
+          title="Resources & Forms" 
           size="small"
           link="/resources"
         />
