@@ -298,18 +298,6 @@ export default function Venues() {
                         <p className="text-gray-600 text-xs italic">For specific rooms and rates, please refer to page 2 of the <a href="https://drive.google.com/file/d/1AkPQEfg6Iz_U0L7tyY1WiFHc0KK0N99o/view?usp=drive_link" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">DCS Form</a>.</p>
                     </div>
 
-                    <div>
-                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>
-                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
-                            </li>
-                            <li>
-                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
-                            </li>
-                        </ul>
-                    </div>
-
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
                         <h4 className="font-semibold text-gray-800 mb-1 text-base">Contact Information</h4>
                         <p><strong>For availability inquiries:</strong> jgmartinez1@up.edu.ph</p>
@@ -355,18 +343,6 @@ export default function Venues() {
                     <div>
                         <h4 className="font-semibold text-base mb-1">Facilities</h4>
                         <p className="text-gray-600 text-xs italic">For specific rooms and rates, please refer to the <a href="https://ice.upd.edu.ph/citizens-charter/" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Citizen's Charter</a>.</p>
-                    </div>
-
-                    <div>
-                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>
-                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
-                            </li>
-                            <li>
-                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
-                            </li>
-                        </ul>
                     </div>
 
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
@@ -536,18 +512,6 @@ export default function Venues() {
                         </ol>
                     </div>
 
-                    <div>
-                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>
-                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
-                            </li>
-                            <li>
-                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
-                            </li>
-                        </ul>
-                    </div>
-
                     <div className="bg-gray-50 border border-gray-200 p-3 rounded-lg text-gray-700">
                         <h4 className="font-semibold text-gray-800 mb-1 text-base">Contact Information</h4>
                         <p><strong>Email:</strong> <a href="mailto:complab@kssp.upd.edu.ph" className="text-blue-600 underline">complab@kssp.upd.edu.ph</a></p>
@@ -641,18 +605,6 @@ export default function Venues() {
 
                         <p className="mt-2 text-gray-600 text-xs italic">For specific rooms and rates, please refer to the <a href="https://drive.google.com/open?id=1HOdArzKrfI3kqYhtwky_7buZA03sB1H6&usp=drive_copy" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">School of Statistics Facility Rates</a>.</p>
                         <p className="text-gray-600 text-xs italic">For maintenance fees, please refer to the <a href="https://drive.google.com/file/d/1MwvQck7mVyOWdkf0KrmKJrG4X5JX951Y/view?usp=drive_link" target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">Maintenance Fees</a>.</p>
-                    </div>
-
-                    <div>
-                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>
-                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
-                            </li>
-                            <li>
-                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
-                            </li>
-                        </ul>
                     </div>
 
                     <div>
@@ -829,19 +781,6 @@ export default function Venues() {
                                 </tbody>
                             </table>
                         </div>
-                    </div>
-
-                    <div>
-                        <h4 className="font-semibold text-base mb-1">Time of Use / Availability</h4>
-                        <ul className="list-disc pl-5 space-y-2">
-                            <li>
-                                <strong>Weekday Event:</strong> After-office events (6:00 PM – 9:00 PM) can be accommodated to avoid disruptions with official University meetings and other office operations. Set-up can start at 4:00 PM.
-                            </li>
-                            <li>
-                                <strong>Weekend Events:</strong> Can be accommodated depending on your time requirement and the availability of the venue.
-                            </li>
-                        </ul>
-                        <p className="mt-2">Mondays to Saturdays – 8:00 AM to 8:00 PM <br /><em className="text-xs text-gray-500">Closed on Sundays and Holidays</em></p>
                     </div>
 
                     <div>
