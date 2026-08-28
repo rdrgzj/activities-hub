@@ -808,7 +808,6 @@ export default function Venues() {
 
     return (
         <div ref={containerRef} className="max-w-6xl mx-auto px-4 md:px-6 py-4 md:py-8 text-left mb-5 w-full overflow-x-hidden">
-            {/* FIXED TOP HEADER / NAVIGATION BAR */}
             <div className="sticky top-0 z-40 backdrop-blur-md pt-3 pb-3 border-b-2 border-black mb-6 -mx-4 px-4 md:mx-0 md:px-0">
                 <h1 className="text-lg md:text-3xl font-heading font-brand-black tracking-tight mb-1">
                     Venue Reservation Guidelines
@@ -823,20 +822,47 @@ export default function Venues() {
                     </span>
                 </div>
 
-                <div className="flex gap-2 overflow-x-auto pb-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-                    {venueList.map((venue) => (
-                        <button
-                            key={venue.id}
-                            onClick={() => handleSelectVenue(venue.id)}
-                            className={`whitespace-nowrap flex-shrink-0 px-3.5 py-1.5 rounded-full text-xs md:text-sm font-medium border-2 border-black transition-all cursor-pointer ${
-                                activeVenue === venue.id
-                                    ? "bg-zinc-900 text-white shadow-[0_2px_0_0_rgba(0,0,0,1)]"
-                                    : "bg-white text-black hover:bg-gray-100"
-                            }`}
-                        >
-                            {venue.title}
-                        </button>
-                    ))}
+                <div className="relative flex items-center">
+                    <button
+                        onClick={() => {
+                            const container = document.getElementById('venue-scroll-container');
+                            if (container) container.scrollBy({ left: -150, behavior: 'smooth' });
+                        }}
+                        className="hidden md:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
+                        aria-label="Scroll left"
+                    >
+                        ◀
+                    </button>
+
+                    <div
+                        id="venue-scroll-container"
+                        className="flex gap-2 overflow-x-auto pb-2 px-10 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden scroll-smooth items-center"
+                    >
+                        {venueList.map((venue) => (
+                            <button
+                                key={venue.id}
+                                onClick={() => handleSelectVenue(venue.id)}
+                                className={`whitespace-nowrap flex-shrink-0 px-3 py-1.5 rounded-full text-xs md:text-sm font-medium border-2 border-black transition-all cursor-pointer ${
+                                    activeVenue === venue.id
+                                        ? "bg-zinc-900 text-white shadow-[0_2px_0_0_rgba(0,0,0,1)]"
+                                        : "bg-white text-black hover:bg-gray-100"
+                                }`}
+                            >
+                                {venue.title}
+                            </button>
+                        ))}
+                    </div>
+
+                    <button
+                        onClick={() => {
+                            const container = document.getElementById('venue-scroll-container');
+                            if (container) container.scrollBy({ left: 150, behavior: 'smooth' });
+                        }}
+                        className="hidden md:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
+                        aria-label="Scroll right"
+                    >
+                        ▶
+                    </button>
                 </div>
             </div>
 
