@@ -47,22 +47,22 @@ export default function Home() {
           link="/sops"
         />
         <DashboardCard 
-          title="Reserve a Venue" 
+          title="Venue Reservation Guidelines" 
           size="small"
           link="/venues"
         />
         <DashboardCard 
-          title="Send an Email" 
+          title="Email Guidelines" 
           size="small"
           link="/emails"
         />
         <DashboardCard 
-          title="Download Forms" 
+          title="Resources" 
           size="small"
           link="/resources"
         />
         <DashboardCard 
-          title="Have a Question?" 
+          title="Frequently Asked Questions" 
           size="small"
           link="/faqs"
         />
