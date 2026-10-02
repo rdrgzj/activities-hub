@@ -14,44 +14,28 @@ export default function FAQs() {
 
     const questions: Question[] = [
         {
-            question: 'Question',
+            question: 'What does the Activities Committee usually do?',
             answer: 'Answer'
         },
         {
-            question: 'Question',
-            answer: 'Answer'
+            question: 'Who can access the Activities Hub?',
+            answer: 'The Activities Hub is primarily used by the UP CURSOR Activities Committee. However, any UP CURSOR-affiliated student or alumni may access it upon request.'
         },
         {
-            question: 'Question',
-            answer: 'Answer'
+            question: 'What is the purpose of the Activities Hub?',
+            answer: 'It centralizes the SOPs and guidelines related to the work and responsibilities of the Activities Committee, making acti-related information more accessible.'
         },
         {
-            question: 'Question',
-            answer: 'Answer'
+            question: 'Are the SOPs mandatory to follow?',
+            answer: 'Yes. Following the SOPs keeps our processes consistent and organized.'
         },
         {
-            question: 'Question',
-            answer: 'Answer'
+            question: 'How far in advance should I book a venue?',
+            answer: 'Most buildings have their own lead time regulations for venue bookings. But to avoid conflicts, it is advisable to reserve a venue 2–3 weeks in advance.'
         },
         {
-            question: 'Question',
-            answer: 'Answer'
-        },
-        {
-            question: 'Question',
-            answer: 'Answer'
-        },
-        {
-            question: 'Question',
-            answer: 'Answer'
-        },
-        {
-            question: 'Question',
-            answer: 'Answer'
-        },
-        {
-            question: 'Question',
-            answer: 'Answer'
+            question: 'Who should I contact if I have a question not listed here?',
+            answer: "You may contact the current term's Activities Head, Jana Rodriguez."
         },
     ];
 
