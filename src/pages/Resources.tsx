@@ -8,6 +8,7 @@ const LINKS = {
         inventory: "https://drive.google.com/open?id=1bUSweg3iGS_O_4Ld6gDRQJf281jT0ef06UU2OvxpbGs&usp=drive_copy",
     },
     venueForms: {
+        helpdesk: "https://docs.google.com/forms/d/e/1FAIpQLSfVzYuI5-Mes6rDvMorsf-ZF_bnxY0ZRD8ffLjZrazO2j7XtA/viewform",
         dcs: "https://drive.google.com/file/d/1AkPQEfg6Iz_U0L7tyY1WiFHc0KK0N99o/view?usp=sharing",
         upCursorLetter: "https://docs.google.com/document/d/1ug976-sDELDGHl2_juQdXaMMPVjOYoJrgf68gQEkPRo/edit?usp=sharing",
         stat: "https://drive.google.com/open?id=1ni_zPpLBHVmNrS8WQvbjF8zk5UBUAGlO&usp=drive_copy"
@@ -60,6 +61,7 @@ export default function Resources() {
                     Venue Reservation Forms
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
+                    <ResourceCard title="DCS Helpdesk Form" url={LINKS.venueForms.helpdesk} />
                     <ResourceCard title="UP CURSOR Letter Template" url={LINKS.venueForms.upCursorLetter} />
                     <ResourceCard title="DCS Form" url={LINKS.venueForms.dcs} />
                     <ResourceCard title="Stat Rental Request Form" url={LINKS.venueForms.stat} />
