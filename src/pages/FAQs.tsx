@@ -15,7 +15,18 @@ export default function FAQs() {
     const questions: Question[] = [
         {
             question: 'What does the Activities Committee usually do?',
-            answer: 'Answer'
+            answer: (
+                <>
+                    <p>Based on UP CURSOR's Organization Constitution, the Activities Committee:</p>
+                    <ul className="list-disc pl-5 mt-2 space-y-1">
+                        <li>Handles logistical needs for all organization activities and events</li>
+                        <li>Manages social affairs such as team building and sports activities</li>
+                        <li>Enforces tambayan rules set by the University, College, and Executive Committee</li>
+                        <li>Safeguards all organization properties and supplies</li>
+                        <li>Develops members' cultural, political, and social awareness through projects</li>
+                    </ul>
+                </>
+            )
         },
         {
             question: 'Who can access the Activities Hub?',
