@@ -828,7 +828,7 @@ export default function Venues() {
                             const container = document.getElementById('venue-scroll-container');
                             if (container) container.scrollBy({ left: -150, behavior: 'smooth' });
                         }}
-                        className="hidden md:flex absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
+                        className="hidden md:flex absolute left-0 top-1/6 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
                         aria-label="Scroll left"
                     >
                         ◀
@@ -858,7 +858,7 @@ export default function Venues() {
                             const container = document.getElementById('venue-scroll-container');
                             if (container) container.scrollBy({ left: 150, behavior: 'smooth' });
                         }}
-                        className="hidden md:flex absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
+                        className="hidden md:flex absolute right-0 top-1/6 z-10 bg-white/90 backdrop-blur-sm border-2 border-black rounded-full w-6 h-6 text-xs items-center justify-center shadow-md hover:bg-gray-100 transition-colors cursor-pointer"
                         aria-label="Scroll right"
                     >
                         ▶
