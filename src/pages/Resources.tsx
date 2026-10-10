@@ -47,7 +47,7 @@ export default function Resources() {
 
             <div className="space-y-4">
                 <h2 className="text-xl font-heading text-brand-black font-bold">
-                    Activities Committee Files
+                    Activities Committee
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
                     <ResourceCard title="Cleaning Schedule" url={LINKS.activitiesCommittee.cleaning} />
@@ -58,7 +58,7 @@ export default function Resources() {
 
             <div className="space-y-4">
                 <h2 className="text-xl font-heading text-brand-black font-bold">
-                    Venue Reservation Forms
+                    Venue Reservation
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl">
                     <ResourceCard title="DCS Helpdesk Form" url={LINKS.venueForms.helpdesk} />
