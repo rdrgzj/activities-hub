@@ -1,0 +1,25 @@
+export const emails = {
+  title: "Email Guidelines",
+  description: "Proper format and template for all official correspondence.",
+  templateTitle: "Email Template",
+  subjectLabel: "Subject Line",
+  subject: "[UP CURSOR] {Briefly state the purpose of email}",
+  bodyLabel: "Body",
+  body: [
+    "Good day, {Name of Recipient / Office / Organization},",
+    "I am writing on behalf of the UP CURSOR to {state your main purpose clearly and concisely, e.g., inquire about..., coordinate regarding..., follow up on...}.",
+    "{Provide necessary details such as date of event, number of attendees, or any relevant details. Keep it brief and easy to read.}",
+    "{Include the request to use necessary equipments such as projectors, sound systems, etc.}",
+    "{Mention any attached files if applicable.}",
+    "We look forward to hearing from you. Thank you very much!",
+    "Regards,",
+  ],
+  remindersTitle: "Reminders",
+  signatureReminder: "Don't forget to change the details of the email signature at the end of your email.",
+  signatureAlt: "Email Signature Example",
+  reminders: [
+    "Ensure that all bracketed template text {like this} is filled out and the curly braces are removed prior to sending.",
+    "Attach any necessary files or endorsement documents referenced in the body of the email.",
+    "Label the email with relevant tags.",
+  ],
+};

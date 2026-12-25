@@ -1,3 +1,4 @@
+import { home } from "../data/Home";
 import { Link } from 'react-router-dom';
 
 interface CardProps {
@@ -8,11 +9,11 @@ interface CardProps {
 
 const DashboardCard: React.FC<CardProps> = ({ title, size = 'small', link }) => {
   return (
-    <Link 
+    <Link
       to={link}
       className={`flex flex-col justify-between p-6 border-2 border-black rounded-[2rem] transition-all duration-150 cursor-pointer text-left
-        ${size === 'large' 
-          ? 'bg-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[240px] md:min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1' 
+        ${size === 'large'
+          ? 'bg-white text-brand-black col-span-2 md:col-span-1 md:row-span-2 min-h-[240px] md:min-h-[340px] shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
           : 'bg-white text-brand-black min-h-[140px] md:min-h-[180px] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-1'
         }`}
     >
@@ -34,38 +35,16 @@ export default function Home() {
   return (
     <div className="max-w-6xl mx-auto px-6 py-8 text-left mb-5">
       <h1 className="text-3xl md:text-5xl font-heading font-brand-black tracking-tight mb-3">
-        WELCOME TO THE ACTIVITIES HUB!
+        {home.title}
       </h1>
       <p className="text-base md:text-xl text-brand-black-50 max-w-2xl">
-        Your central reference for logistics operations.
+        {home.description}
       </p>
 
       <div className="py-10 grid grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
-        <DashboardCard 
-          title="View SOPs" 
-          size="large"
-          link="/sops"
-        />
-        <DashboardCard 
-          title="Venue Reservation Guidelines" 
-          size="small"
-          link="/venues"
-        />
-        <DashboardCard 
-          title="Email Guidelines" 
-          size="small"
-          link="/emails"
-        />
-        <DashboardCard 
-          title="Resources & Forms" 
-          size="small"
-          link="/resources"
-        />
-        <DashboardCard 
-          title="Frequently Asked Questions" 
-          size="small"
-          link="/faqs"
-        />
+        {home.cards.map((card, index) => (
+          <DashboardCard key={card.link} {...card} size={index === 0 ? "large" : "small"} />
+        ))}
       </div>
 
     </div>
