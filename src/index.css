@@ -4,8 +4,11 @@
   --font-logo: "Aleo", serif;
   --font-heading: "Montserrat", sans-serif;
   --font-sans: "Inter", sans-serif;
-  --color-brand-white: #f6f7f8;
+  --color-brand-white: #F6F7F8;
+  --color-brand-card: #FFFFFF;
+  --color-brand-secondary: #52525B;
+  --color-brand-accent: #FCE8EC;
   --color-brand-green: #10743C;
   --color-brand-black: #161616;
-  --color-brand-red: #bd152c;
+  --color-brand-red: #BD152C;
 }

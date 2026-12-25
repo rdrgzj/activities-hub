@@ -23,4 +23,11 @@ dist-ssr
 *.sln
 *.sw?
 
+# own system
 *.Zone.Identifier
+logistics.code-workspace
+
+# agents
+.agents
+.aws
+.codex

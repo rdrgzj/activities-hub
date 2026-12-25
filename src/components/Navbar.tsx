@@ -1,6 +1,8 @@
+import { navigation } from "../data/navigation";
+import GlobalSearch from "./GlobalSearch";
 import { NavLink } from 'react-router-dom';
 import { useState } from 'react';
-import actiLogo from '../assets/acti-logo.png'; 
+import actiLogo from '../assets/acti-logo.png';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,14 +21,14 @@ export default function Navbar() {
 
   return (
     <div className="w-full relative z-50">
-      <nav className="flex flex-row items-center justify-between px-8 py-4 w-full">
-        
+      <nav className="flex flex-wrap items-center justify-between gap-4 lg:grid lg:grid-cols-[1fr_auto_1fr] px-4 sm:px-8 py-4 w-full">
+
         {/* Left Side: Logo */}
-        <NavLink to="/" className="flex flex-row items-center gap-3 shrink-0 no-underline">
-          <img 
-            src={actiLogo} 
-            alt="acti logo" 
-            className="w-13 h-13 object-contain block shrink-0" 
+        <NavLink to="/" className="flex flex-row items-center gap-3 shrink-0 no-underline lg:justify-self-start">
+          <img
+            src={actiLogo}
+            alt="acti logo"
+            className="w-13 h-13 object-contain block shrink-0"
           />
           <span className="text-brand-red font-logo text-sm font-bold tracking-wider whitespace-nowrap translate-y-[2px]">
             ACTIVITIES
@@ -34,19 +36,23 @@ export default function Navbar() {
         </NavLink>
 
         {/* --- DESKTOP NAVIGATION --- */}
-        <div className="hidden md:flex gap-7 items-center font-heading font-bold text-sm tracking-wide shrink-0">
-          <NavLink to="/" end className={getLinkClass}>Home</NavLink>
-          <NavLink to="/sops" className={getLinkClass}>SOPs</NavLink>
-          <NavLink to="/venues" className={getLinkClass}>Venues</NavLink>
-          <NavLink to="/emails" className={getLinkClass}>Emails</NavLink>
-          <NavLink to="/resources" className={getLinkClass}>Resources</NavLink>
-          <NavLink to="/faqs" className={getLinkClass}>FAQs</NavLink>
+        <div className="hidden lg:flex gap-3 xl:gap-7 items-center font-heading font-bold text-sm tracking-wide shrink-0">
+          {navigation.map(({ path, label }) => (
+            <NavLink
+              key={path}
+              to={path}
+              end={path === "/"}
+              className={getLinkClass}
+            >
+              {label}
+            </NavLink>
+          ))}
         </div>
 
         {/* --- MOBILE HAMBURGER BUTTON --- */}
-        <button 
+        <button
           onClick={() => setIsOpen(!isOpen)}
-          className="flex md:hidden items-center justify-center p-2 text-brand-black border-2 border-black rounded-lg hover:bg-gray-100 cursor-pointer select-none"
+          className="flex lg:hidden items-center justify-center p-2 text-brand-black border-2 border-black rounded-lg hover:bg-gray-100 cursor-pointer select-none"
           aria-label="Toggle Menu"
         >
           {isOpen ? (
@@ -59,17 +65,25 @@ export default function Navbar() {
             </svg>
           )}
         </button>
+        <div className="w-full lg:max-w-60 xl:max-w-72 lg:justify-self-end">
+          <GlobalSearch />
+        </div>
       </nav>
 
       {/* --- MOBILE DROPDOWN MENU PANEL --- */}
       {isOpen && (
-        <div className="flex md:hidden flex-col gap-4 pl-8 py-4 w-full bg-brand-gray border-t border-gray-200 font-heading shadow-[0_4px_0_0_rgba(0,0,0,1)]">
-          <NavLink to="/" end onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Home</NavLink>
-          <NavLink to="/sops" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>SOPs</NavLink>
-          <NavLink to="/venues" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Venues</NavLink>
-          <NavLink to="/emails" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Emails</NavLink>
-          <NavLink to="/resources" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>Resources</NavLink>
-          <NavLink to="/faqs" onClick={() => setIsOpen(false)} className={getMobileLinkClass}>FAQs</NavLink>
+        <div className="flex lg:hidden flex-col gap-4 pl-8 py-4 w-full bg-brand-gray border-t border-gray-200 font-heading shadow-[0_4px_0_0_rgba(0,0,0,1)]">
+          {navigation.map(({ path, label }) => (
+            <NavLink
+              key={path}
+              to={path}
+              end={path === "/"}
+              onClick={() => setIsOpen(false)}
+              className={getMobileLinkClass}
+            >
+              {label}
+            </NavLink>
+          ))}
         </div>
       )}
     </div>
