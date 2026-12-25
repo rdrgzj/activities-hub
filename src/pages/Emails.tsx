@@ -1,5 +1,7 @@
 import signature from "../assets/signature.png";
 import { emails } from "../data/Emails";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 function formatPlaceholders(text: string, example = false) {
   return text.split(/(\{[^{}]+\})/g).map((part, index) => {
@@ -24,6 +26,20 @@ function EmailField({ label, value }: { label: string; value: string }) {
 const headingClass = "text-[24px] leading-[1.25] font-bold font-heading text-brand-black mt-10 mb-2";
 
 export default function Emails() {
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    const targetId = hash.slice(1);
+    if (!targetId) return;
+
+    requestAnimationFrame(() => {
+      document.getElementById(targetId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    });
+  }, [hash]);
+
   return (
     <div className="max-w-3xl mx-auto px-6 py-8 text-left mb-5 font-sans text-brand-black">
       <header>
@@ -35,7 +51,7 @@ export default function Emails() {
         </p>
       </header>
 
-      <section>
+      <section id="email-template" className="scroll-mt-32">
         <h2 className={headingClass}>{emails.templateTitle}</h2>
         <div className="space-y-6 bg-brand-card border-2 border-brand-black rounded-2xl p-6 text-left shadow-[4px_4px_0_#161616]">
           <EmailField label={emails.subjectLabel} value={emails.subject} />
@@ -43,7 +59,7 @@ export default function Emails() {
         </div>
       </section>
 
-      <section>
+      <section id="email-reminders" className="scroll-mt-32">
         <h2 className={headingClass}>{emails.remindersTitle}</h2>
         <ul className="list-disc pl-5 space-y-2 text-[16px] leading-6 text-brand-black">
           <li>

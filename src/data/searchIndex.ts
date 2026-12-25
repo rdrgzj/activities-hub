@@ -30,8 +30,8 @@ export const searchIndex = [
     entry("FAQs", title, `/faqs?item=${index}#item-${index}`)
   ),
 
-  entry("Emails", emails.templateTitle, "/emails", "Email"),
-  entry("Emails", emails.remindersTitle, "/emails"),
+  entry("Emails", emails.templateTitle, "/emails#email-template", "Email"),
+  entry("Emails", emails.remindersTitle, "/emails#email-reminders"),
 
   ...resourceSearchEntries,
 ];
