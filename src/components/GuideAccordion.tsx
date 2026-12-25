@@ -1,4 +1,5 @@
-import { useSearchParams } from "react-router-dom";
+import { useEffect } from "react";
+import { useLocation, useSearchParams } from "react-router-dom";
 import type { Guide } from "../data/guide";
 import { GuideContent } from "./GuideContent";
 
@@ -9,6 +10,21 @@ interface Props {
 
 export function GuideAccordion({ intro, items }: Props) {
   const [params, setParams] = useSearchParams();
+  const location = useLocation();
+  const activeItem = params.get("item");
+
+  useEffect(() => {
+    if (activeItem === null) return;
+
+    const targetId = location.hash.slice(1) || `item-${activeItem}`;
+
+    requestAnimationFrame(() => {
+      document.getElementById(targetId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    });
+  }, [activeItem, location.hash]);
 
   return (
     <>
@@ -23,7 +39,7 @@ export function GuideAccordion({ intro, items }: Props) {
             <div
               key={title}
               id={"item-" + index}
-              className="bg-white border-2 border-black rounded-[1.25rem] overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
+              className="scroll-mt-32 bg-white border-2 border-black rounded-[1.25rem] overflow-hidden text-left shadow-[0_4px_0_0_rgba(0,0,0,1)]"
             >
               <button
                 aria-expanded={isOpen}

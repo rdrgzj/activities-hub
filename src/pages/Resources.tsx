@@ -1,21 +1,46 @@
 import { resources } from "../data/Resources";
 import { FiExternalLink } from "react-icons/fi";
+import { useEffect } from "react";
 
-function ResourceCard({ title, url }: { title: string; url: string }) {
+function ResourceCard({
+  id,
+  title,
+  url,
+}: {
+  id: string;
+  title: string;
+  url: string;
+}) {
   return (
     <a
+      id={`resource-${id}`}
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="flex items-center justify-between p-5 bg-white border-2 border-black rounded-[1.25rem] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-gray-50 transition-all cursor-pointer group"
+      className="scroll-mt-32 flex items-center justify-between p-5 bg-white border-2 border-black rounded-[1.25rem] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:bg-gray-50 transition-all cursor-pointer group"
     >
-      <span className="font-bold text-brand-black group-hover:underline">{title}</span>
+      <span className="font-bold text-brand-black group-hover:underline">
+        {title}
+      </span>
       <FiExternalLink className="text-xl text-brand-black flex-shrink-0 ml-4" />
     </a>
   );
 }
 
 export default function Resources() {
+  useEffect(() => {
+    const targetId = window.location.hash.slice(1);
+
+    if (!targetId) return;
+
+    requestAnimationFrame(() => {
+      document.getElementById(targetId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
+    });
+  }, []);
+
   return (
     <div className="max-w-6xl mx-auto px-6 py-8 text-left mb-5 space-y-12 font-sans">
       <div>
