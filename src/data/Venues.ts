@@ -363,7 +363,7 @@ export const venueList: (Guide & { id: string })[] = [
   },
   {
     id: "ice",
-    title: "Institute of Civil Engineering",
+    title: "ICE",
     content: {
       kind: "guide",
       content: [
@@ -724,7 +724,7 @@ export const venueList: (Guide & { id: string })[] = [
   },
   {
     id: "school-of-stats",
-    title: "School of Statistics",
+    title: "School of Stat",
     content: {
       kind: "guide",
       content: [
@@ -969,8 +969,8 @@ export const venueList: (Guide & { id: string })[] = [
     },
   },
   {
-    id: "student-union",
-    title: "Student Union Building (SUB)",
+    id: "sub",
+    title: "SUB",
     content: {
       kind: "guide",
       content: [
